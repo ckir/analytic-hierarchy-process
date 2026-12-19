@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle" xml:space="preserve">
+    <value>Analitik Hiyerarşi Süreci (AHP)</value>
+  </data>
+  <data name="AppSubtitle" xml:space="preserve">
+    <value>Çok Kriterli Karar Çalışma Alanı</value>
+  </data>
+  <data name="NavHierarchy" xml:space="preserve">
+    <value>Hiyerarşi</value>
+  </data>
+  <data name="NavEvaluators" xml:space="preserve">
+    <value>Değerlendiriciler</value>
+  </data>
+  <data name="NavComparisons" xml:space="preserve">
+    <value>Karşılaştırmalar</value>
+  </data>
+  <data name="NavResults" xml:space="preserve">
+    <value>Sonuçlar</value>
+  </data>
+  <data name="NavSensitivity" xml:space="preserve">
+    <value>Duyarlılık</value>
+  </data>
+  <data name="ActionNew" xml:space="preserve">
+    <value>Yeni</value>
+  </data>
+  <data name="ActionOpen" xml:space="preserve">
+    <value>Aç</value>
+  </data>
+  <data name="ActionSave" xml:space="preserve">
+    <value>Kaydet</value>
+  </data>
+  <data name="ActionSaveAs" xml:space="preserve">
+    <value>Farklı Kaydet</value>
+  </data>
+  <data name="ActionUndo" xml:space="preserve">
+    <value>Geri Al</value>
+  </data>
+  <data name="ActionRedo" xml:space="preserve">
+    <value>Yinele</value>
+  </data>
+  <data name="ActionExport" xml:space="preserve">
+    <value>Dışa Aktar</value>
+  </data>
+  <data name="ActionAdd" xml:space="preserve">
+    <value>Ekle</value>
+  </data>
+  <data name="ActionRemove" xml:space="preserve">
+    <value>Kaldır</value>
+  </data>
+  <data name="ActionReset" xml:space="preserve">
+    <value>Sıfırla</value>
+  </data>
+  <data name="ActionImportEvaluator" xml:space="preserve">
+    <value>Değerlendirici İçe Aktar</value>
+  </data>
+  <data name="ActionExportEvaluator" xml:space="preserve">
+    <value>Değerlendirici Dışa Aktar</value>
+  </data>
+  <data name="ActionApply" xml:space="preserve">
+    <value>Uygula</value>
+  </data>
+  <data name="ActionCancel" xml:space="preserve">
+    <value>İptal</value>
+  </data>
+  <data name="ActionClose" xml:space="preserve">
+    <value>Kapat</value>
+  </data>
+  <data name="ThemeLabel" xml:space="preserve">
+    <value>Tema</value>
+  </data>
+  <data name="ThemeSystem" xml:space="preserve">
+    <value>Sistem</value>
+  </data>
+  <data name="ThemeLight" xml:space="preserve">
+    <value>Açık</value>
+  </data>
+  <data name="ThemeDark" xml:space="preserve">
+    <value>Koyu</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>Dil</value>
+  </data>
+  <data name="ExportLanguageLabel" xml:space="preserve">
+    <value>Rapor Dili</value>
+  </data>
+  <data name="ModeLabel" xml:space="preserve">
+    <value>Değerlendirme Modu</value>
+  </data>
+  <data name="ModeRelative" xml:space="preserve">
+    <value>Göreli (İkili)</value>
+  </data>
+  <data name="ModeRatings" xml:space="preserve">
+    <value>Derecelendirme (Mutlak)</value>
+  </data>
+  <data name="MethodLabel" xml:space="preserve">
+    <value>Önceliklendirme Yöntemi</value>
+  </data>
+  <data name="MethodEigenvector" xml:space="preserve">
+    <value>Temel Özvektör</value>
+  </data>
+  <data name="MethodRgmm" xml:space="preserve">
+    <value>Satır Geometrik Ortalaması (RGMM)</value>
+  </data>
+  <data name="SynthesisLabel" xml:space="preserve">
+    <value>Sentez Modu</value>
+  </data>
+  <data name="SynthesisDistributive" xml:space="preserve">
+    <value>Dağıtıcı</value>
+  </data>
+  <data name="SynthesisIdeal" xml:space="preserve">
+    <value>İdeal</value>
+  </data>
+  <data name="GroupMethodLabel" xml:space="preserve">
+    <value>Grup Birleştirme</value>
+  </data>
+  <data name="GroupMethodAij" xml:space="preserve">
+    <value>AIJ (Bireysel Yargılar)</value>
+  </data>
+  <data name="GroupMethodAipGeometric" xml:space="preserve">
+    <value>AIP (Öncelikler — Geometrik)</value>
+  </data>
+  <data name="GroupMethodAipArithmetic" xml:space="preserve">
+    <value>AIP (Öncelikler — Aritmetik)</value>
+  </data>
+  <data name="ConsistencyThresholdLabel" xml:space="preserve">
+    <value>Tutarlılık Eşiği (CR)</value>
+  </data>
+  <data name="ProjectTitleLabel" xml:space="preserve">
+    <value>Proje Başlığı</value>
+  </data>
+  <data name="ProjectDescriptionLabel" xml:space="preserve">
+    <value>Açıklama</value>
+  </data>
+  <data name="GoalLabel" xml:space="preserve">
+    <value>Karar Amacı</value>
+  </data>
+  <data name="CriteriaLabel" xml:space="preserve">
+    <value>Kriterler</value>
+  </data>
+  <data name="SubCriteriaLabel" xml:space="preserve">
+    <value>Alt Kriterler</value>
+  </data>
+  <data name="AlternativesLabel" xml:space="preserve">
+    <value>Alternatifler</value>
+  </data>
+  <data name="IntensitiesLabel" xml:space="preserve">
+    <value>Derece Düzeyleri</value>
+  </data>
+  <data name="AddCriterion" xml:space="preserve">
+    <value>Kriter Ekle</value>
+  </data>
+  <data name="AddSubCriterion" xml:space="preserve">
+    <value>Alt Kriter Ekle</value>
+  </data>
+  <data name="AddAlternative" xml:space="preserve">
+    <value>Alternatif Ekle</value>
+  </data>
+  <data name="AddIntensity" xml:space="preserve">
+    <value>Düzey Ekle</value>
+  </data>
+  <data name="EvaluatorsLabel" xml:space="preserve">
+    <value>Değerlendiriciler</value>
+  </data>
+  <data name="ActiveEvaluatorLabel" xml:space="preserve">
+    <value>Etkin Değerlendirici</value>
+  </data>
+  <data name="EvaluatorNameLabel" xml:space="preserve">
+    <value>Değerlendirici Adı</value>
+  </data>
+  <data name="EvaluatorRoleLabel" xml:space="preserve">
+    <value>Rol / Not</value>
+  </data>
+  <data name="EvaluatorWeightLabel" xml:space="preserve">
+    <value>Ağırlık</value>
+  </data>
+  <data name="GroupConsensusLabel" xml:space="preserve">
+    <value>Grup Uzlaşısı</value>
+  </data>
+  <data name="AddEvaluator" xml:space="preserve">
+    <value>Değerlendirici Ekle</value>
+  </data>
+  <data name="EvaluatorImportSuccess" xml:space="preserve">
+    <value>Değerlendirici paketi başarıyla içe aktarıldı.</value>
+  </data>
+  <data name="EvaluatorHashMismatch" xml:space="preserve">
+    <value>Değerlendirici paketi mevcut proje hiyerarşisiyle eşleşmiyor.</value>
+  </data>
+  <data name="ComparisonViewSlider" xml:space="preserve">
+    <value>Kaydırıcı Görünümü</value>
+  </data>
+  <data name="ComparisonViewMatrix" xml:space="preserve">
+    <value>Matris Görünümü</value>
+  </data>
+  <data name="SaatyScale1" xml:space="preserve">
+    <value>Eşit önem</value>
+  </data>
+  <data name="SaatyScale2" xml:space="preserve">
+    <value>Zayıf önem</value>
+  </data>
+  <data name="SaatyScale3" xml:space="preserve">
+    <value>Orta düzeyde önem</value>
+  </data>
+  <data name="SaatyScale4" xml:space="preserve">
+    <value>Orta ile güçlü arası</value>
+  </data>
+  <data name="SaatyScale5" xml:space="preserve">
+    <value>Güçlü önem</value>
+  </data>
+  <data name="SaatyScale6" xml:space="preserve">
+    <value>Güçlü ile çok güçlü arası</value>
+  </data>
+  <data name="SaatyScale7" xml:space="preserve">
+    <value>Çok güçlü önem</value>
+  </data>
+  <data name="SaatyScale8" xml:space="preserve">
+    <value>Çok, çok güçlü</value>
+  </data>
+  <data name="SaatyScale9" xml:space="preserve">
+    <value>Aşırı önem</value>
+  </data>
+  <data name="ComparisonPromptFormat" xml:space="preserve">
+    <value>{0} öğesini {1} öğesine göre karşılaştırın</value>
+  </data>
+  <data name="AssignRatingPrompt" xml:space="preserve">
+    <value>Her alternatif için bir derece düzeyi atayın</value>
+  </data>
+  <data name="LambdaMaxLabel" xml:space="preserve">
+    <value>Temel Özdeğer (λmax)</value>
+  </data>
+  <data name="ConsistencyIndexLabel" xml:space="preserve">
+    <value>Tutarlılık İndeksi (CI)</value>
+  </data>
+  <data name="RandomIndexLabel" xml:space="preserve">
+    <value>Rastgele İndeks (RI)</value>
+  </data>
+  <data name="ConsistencyRatioLabel" xml:space="preserve">
+    <value>Tutarlılık Oranı (CR)</value>
+  </data>
+  <data name="StatusConsistent" xml:space="preserve">
+    <value>Tutarlı</value>
+  </data>
+  <data name="StatusInconsistent" xml:space="preserve">
+    <value>Tutarsız</value>
+  </data>
+  <data name="InconsistencyAdvisorTitle" xml:space="preserve">
+    <value>Tutarsızlık Danışmanı</value>
+  </data>
+  <data name="InconsistencySuggestionFormat" xml:space="preserve">
+    <value>{0} vs {1}: mevcut {2}, ideal {3} (sapma {4}x)</value>
+  </data>
+  <data name="WarningMatrixExceedsRiFormat" xml:space="preserve">
+    <value>Matris boyutu {0}, Saaty RI tablosu sınırını ({1}) aşıyor; maksimum değer kullanılıyor.</value>
+  </data>
+  <data name="RankColumn" xml:space="preserve">
+    <value>Sıra</value>
+  </data>
+  <data name="AlternativeColumn" xml:space="preserve">
+    <value>Alternatif</value>
+  </data>
+  <data name="GlobalScoreColumn" xml:space="preserve">
+    <value>Genel Puan</value>
+  </data>
+  <data name="IdealizedScoreColumn" xml:space="preserve">
+    <value>İdealize Puan</value>
+  </data>
+  <data name="LocalWeightColumn" xml:space="preserve">
+    <value>Yerel Ağırlık</value>
+  </data>
+  <data name="GlobalWeightColumn" xml:space="preserve">
+    <value>Genel Ağırlık</value>
+  </data>
+  <data name="CriterionColumn" xml:space="preserve">
+    <value>Kriter</value>
+  </data>
+  <data name="CriteriaContributionsTitle" xml:space="preserve">
+    <value>Kriter Katkıları</value>
+  </data>
+  <data name="SensitivityTargetCriterionLabel" xml:space="preserve">
+    <value>Hedef Kriter</value>
+  </data>
+  <data name="SensitivityWeightLabel" xml:space="preserve">
+    <value>Kriter Ağırlığı</value>
+  </data>
+  <data name="SensitivityCrossoversTitle" xml:space="preserve">
+    <value>Sıra Değişim Noktaları</value>
+  </data>
+  <data name="SensitivityNoCrossovers" xml:space="preserve">
+    <value>[0, 1] aralığında sıra değişimi oluşmuyor.</value>
+  </data>
+  <data name="SensitivityCrossoverFormat" xml:space="preserve">
+    <value>{0} ve {1}, {2} ağırlığında eşitleniyor (puan {3})</value>
+  </data>
+  <data name="ExportFormatPdf" xml:space="preserve">
+    <value>PDF Raporu (.pdf)</value>
+  </data>
+  <data name="ExportFormatJson" xml:space="preserve">
+    <value>JSON Verisi (.json)</value>
+  </data>
+  <data name="ExportFormatCsv" xml:space="preserve">
+    <value>CSV Tablosu (.csv)</value>
+  </data>
+  <data name="ExportFormatExcel" xml:space="preserve">
+    <value>Excel Kitabı (.xlsx)</value>
+  </data>
+  <data name="ExportFormatMarkdown" xml:space="preserve">
+    <value>Markdown Raporu (.md)</value>
+  </data>
+  <data name="ExportFormatHtml" xml:space="preserve">
+    <value>HTML Raporu (.html)</value>
+  </data>
+  <data name="ReportGeneratedOnFormat" xml:space="preserve">
+    <value>Oluşturulma: {0}</value>
+  </data>
+  <data name="ReportSectionSummary" xml:space="preserve">
+    <value>Yönetici Özeti</value>
+  </data>
+  <data name="ReportSectionHierarchy" xml:space="preserve">
+    <value>Hiyerarşi ve Ağırlıklar</value>
+  </data>
+  <data name="ReportSectionMatrices" xml:space="preserve">
+    <value>İkili Matrisler ve Derecelendirmeler</value>
+  </data>
+  <data name="ReportSectionGroup" xml:space="preserve">
+    <value>Grup Değerlendiricileri ve Uzlaşı</value>
+  </data>
+  <data name="ReportSectionSensitivity" xml:space="preserve">
+    <value>Duyarlılık Analizi</value>
+  </data>
+  <data name="ReportSectionDiagnostics" xml:space="preserve">
+    <value>Tutarlılık Tanısı</value>
+  </data>
+  <data name="ReportFooterNotice" xml:space="preserve">
+    <value>Analytic Hierarchy Process (AHP) tarafından oluşturuldu — PolyForm Noncommercial License 1.0.0</value>
+  </data>
+  <data name="ValidationNoCriteria" xml:space="preserve">
+    <value>Hiyerarşiyi değerlendirmek için en az bir kriter ekleyin.</value>
+  </data>
+  <data name="ValidationNoAlternatives" xml:space="preserve">
+    <value>Sıralama hesaplamak için en az bir alternatif ekleyin.</value>
+  </data>
+  <data name="ValidationNoEvaluators" xml:space="preserve">
+    <value>En az bir değerlendirici profili ekleyin.</value>
+  </data>
+  <data name="ValidationInvalidWeight" xml:space="preserve">
+    <value>Değerlendirici ağırlığı sonlu ve pozitif bir sayı olmalıdır.</value>
+  </data>
+  <data name="ValidationMissingIntensities" xml:space="preserve">
+    <value>Derecelendirme modunda her yaprak kriter için en az bir düzey tanımlayın.</value>
+  </data>
+  <data name="UnsavedChangesTitle" xml:space="preserve">
+    <value>Kaydedilmemiş Değişiklikler</value>
+  </data>
+  <data name="UnsavedChangesPrompt" xml:space="preserve">
+    <value>Kaydedilmemiş değişiklikleriniz var. Devam etmeden önce kaydedilsin mi?</value>
+  </data>
+  <data name="ErrorFileLoadFailed" xml:space="preserve">
+    <value>Dosya yüklenemedi.</value>
+  </data>
+  <data name="ErrorFileSaveFailed" xml:space="preserve">
+    <value>Dosya kaydedilemedi.</value>
+  </data>
+  <data name="ErrorExportFailed" xml:space="preserve">
+    <value>Rapor dışa aktarılamadı.</value>
+  </data>
+</root>

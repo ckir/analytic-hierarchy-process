@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle" xml:space="preserve">
+    <value>Αναλυτική Ιεραρχική Διαδικασία (AHP)</value>
+  </data>
+  <data name="AppSubtitle" xml:space="preserve">
+    <value>Περιβάλλον Πολυκριτηριακής Λήψης Αποφάσεων</value>
+  </data>
+  <data name="NavHierarchy" xml:space="preserve">
+    <value>Ιεραρχία</value>
+  </data>
+  <data name="NavEvaluators" xml:space="preserve">
+    <value>Αξιολογητές</value>
+  </data>
+  <data name="NavComparisons" xml:space="preserve">
+    <value>Συγκρίσεις</value>
+  </data>
+  <data name="NavResults" xml:space="preserve">
+    <value>Αποτελέσματα</value>
+  </data>
+  <data name="NavSensitivity" xml:space="preserve">
+    <value>Ευαισθησία</value>
+  </data>
+  <data name="ActionNew" xml:space="preserve">
+    <value>Νέο</value>
+  </data>
+  <data name="ActionOpen" xml:space="preserve">
+    <value>Άνοιγμα</value>
+  </data>
+  <data name="ActionSave" xml:space="preserve">
+    <value>Αποθήκευση</value>
+  </data>
+  <data name="ActionSaveAs" xml:space="preserve">
+    <value>Αποθήκευση ως</value>
+  </data>
+  <data name="ActionUndo" xml:space="preserve">
+    <value>Αναίρεση</value>
+  </data>
+  <data name="ActionRedo" xml:space="preserve">
+    <value>Επανάληψη</value>
+  </data>
+  <data name="ActionExport" xml:space="preserve">
+    <value>Εξαγωγή</value>
+  </data>
+  <data name="ActionAdd" xml:space="preserve">
+    <value>Προσθήκη</value>
+  </data>
+  <data name="ActionRemove" xml:space="preserve">
+    <value>Αφαίρεση</value>
+  </data>
+  <data name="ActionReset" xml:space="preserve">
+    <value>Επαναφορά</value>
+  </data>
+  <data name="ActionImportEvaluator" xml:space="preserve">
+    <value>Εισαγωγή αξιολογητή</value>
+  </data>
+  <data name="ActionExportEvaluator" xml:space="preserve">
+    <value>Εξαγωγή αξιολογητή</value>
+  </data>
+  <data name="ActionApply" xml:space="preserve">
+    <value>Εφαρμογή</value>
+  </data>
+  <data name="ActionCancel" xml:space="preserve">
+    <value>Ακύρωση</value>
+  </data>
+  <data name="ActionClose" xml:space="preserve">
+    <value>Κλείσιμο</value>
+  </data>
+  <data name="ThemeLabel" xml:space="preserve">
+    <value>Θέμα</value>
+  </data>
+  <data name="ThemeSystem" xml:space="preserve">
+    <value>Σύστημα</value>
+  </data>
+  <data name="ThemeLight" xml:space="preserve">
+    <value>Φωτεινό</value>
+  </data>
+  <data name="ThemeDark" xml:space="preserve">
+    <value>Σκοτεινό</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>Γλώσσα</value>
+  </data>
+  <data name="ExportLanguageLabel" xml:space="preserve">
+    <value>Γλώσσα αναφοράς</value>
+  </data>
+  <data name="ModeLabel" xml:space="preserve">
+    <value>Λειτουργία αξιολόγησης</value>
+  </data>
+  <data name="ModeRelative" xml:space="preserve">
+    <value>Σχετική (ανά ζεύγη)</value>
+  </data>
+  <data name="ModeRatings" xml:space="preserve">
+    <value>Βαθμολογήσεις (απόλυτη)</value>
+  </data>
+  <data name="MethodLabel" xml:space="preserve">
+    <value>Μέθοδος προτεραιοτήτων</value>
+  </data>
+  <data name="MethodEigenvector" xml:space="preserve">
+    <value>Κύριο ιδιοδιάνυσμα</value>
+  </data>
+  <data name="MethodRgmm" xml:space="preserve">
+    <value>Γεωμετρικός μέσος γραμμών (RGMM)</value>
+  </data>
+  <data name="SynthesisLabel" xml:space="preserve">
+    <value>Λειτουργία σύνθεσης</value>
+  </data>
+  <data name="SynthesisDistributive" xml:space="preserve">
+    <value>Κατανεμητική</value>
+  </data>
+  <data name="SynthesisIdeal" xml:space="preserve">
+    <value>Ιδανική</value>
+  </data>
+  <data name="GroupMethodLabel" xml:space="preserve">
+    <value>Ομαδική συνάθροιση</value>
+  </data>
+  <data name="GroupMethodAij" xml:space="preserve">
+    <value>AIJ (ατομικές κρίσεις)</value>
+  </data>
+  <data name="GroupMethodAipGeometric" xml:space="preserve">
+    <value>AIP (προτεραιότητες — γεωμετρικός)</value>
+  </data>
+  <data name="GroupMethodAipArithmetic" xml:space="preserve">
+    <value>AIP (προτεραιότητες — αριθμητικός)</value>
+  </data>
+  <data name="ConsistencyThresholdLabel" xml:space="preserve">
+    <value>Όριο συνέπειας (CR)</value>
+  </data>
+  <data name="ProjectTitleLabel" xml:space="preserve">
+    <value>Τίτλος έργου</value>
+  </data>
+  <data name="ProjectDescriptionLabel" xml:space="preserve">
+    <value>Περιγραφή</value>
+  </data>
+  <data name="GoalLabel" xml:space="preserve">
+    <value>Στόχος απόφασης</value>
+  </data>
+  <data name="CriteriaLabel" xml:space="preserve">
+    <value>Κριτήρια</value>
+  </data>
+  <data name="SubCriteriaLabel" xml:space="preserve">
+    <value>Υποκριτήρια</value>
+  </data>
+  <data name="AlternativesLabel" xml:space="preserve">
+    <value>Εναλλακτικές</value>
+  </data>
+  <data name="IntensitiesLabel" xml:space="preserve">
+    <value>Εντάσεις αξιολόγησης</value>
+  </data>
+  <data name="AddCriterion" xml:space="preserve">
+    <value>Προσθήκη κριτηρίου</value>
+  </data>
+  <data name="AddSubCriterion" xml:space="preserve">
+    <value>Προσθήκη υποκριτηρίου</value>
+  </data>
+  <data name="AddAlternative" xml:space="preserve">
+    <value>Προσθήκη εναλλακτικής</value>
+  </data>
+  <data name="AddIntensity" xml:space="preserve">
+    <value>Προσθήκη έντασης</value>
+  </data>
+  <data name="EvaluatorsLabel" xml:space="preserve">
+    <value>Αξιολογητές</value>
+  </data>
+  <data name="ActiveEvaluatorLabel" xml:space="preserve">
+    <value>Ενεργός αξιολογητής</value>
+  </data>
+  <data name="EvaluatorNameLabel" xml:space="preserve">
+    <value>Όνομα αξιολογητή</value>
+  </data>
+  <data name="EvaluatorRoleLabel" xml:space="preserve">
+    <value>Ρόλος / σημείωση</value>
+  </data>
+  <data name="EvaluatorWeightLabel" xml:space="preserve">
+    <value>Βάρος</value>
+  </data>
+  <data name="GroupConsensusLabel" xml:space="preserve">
+    <value>Ομαδική συναίνεση</value>
+  </data>
+  <data name="AddEvaluator" xml:space="preserve">
+    <value>Προσθήκη αξιολογητή</value>
+  </data>
+  <data name="EvaluatorImportSuccess" xml:space="preserve">
+    <value>Το πακέτο αξιολογητή εισήχθη με επιτυχία.</value>
+  </data>
+  <data name="EvaluatorHashMismatch" xml:space="preserve">
+    <value>Το πακέτο αξιολογητή δεν αντιστοιχεί στην τρέχουσα δομή ιεραρχίας του έργου.</value>
+  </data>
+  <data name="ComparisonViewSlider" xml:space="preserve">
+    <value>Ρυθμιστικά</value>
+  </data>
+  <data name="ComparisonViewMatrix" xml:space="preserve">
+    <value>Πίνακας</value>
+  </data>
+  <data name="SaatyScale1" xml:space="preserve">
+    <value>Ίση σημαντικότητα</value>
+  </data>
+  <data name="SaatyScale2" xml:space="preserve">
+    <value>Ασθενής σημαντικότητα</value>
+  </data>
+  <data name="SaatyScale3" xml:space="preserve">
+    <value>Μέτρια σημαντικότητα</value>
+  </data>
+  <data name="SaatyScale4" xml:space="preserve">
+    <value>Μέτρια προς ισχυρή</value>
+  </data>
+  <data name="SaatyScale5" xml:space="preserve">
+    <value>Ισχυρή σημαντικότητα</value>
+  </data>
+  <data name="SaatyScale6" xml:space="preserve">
+    <value>Ισχυρή προς πολύ ισχυρή</value>
+  </data>
+  <data name="SaatyScale7" xml:space="preserve">
+    <value>Πολύ ισχυρή σημαντικότητα</value>
+  </data>
+  <data name="SaatyScale8" xml:space="preserve">
+    <value>Πολύ, πολύ ισχυρή</value>
+  </data>
+  <data name="SaatyScale9" xml:space="preserve">
+    <value>Ακραία σημαντικότητα</value>
+  </data>
+  <data name="ComparisonPromptFormat" xml:space="preserve">
+    <value>Συγκρίνετε το {0} ως προς το {1}</value>
+  </data>
+  <data name="AssignRatingPrompt" xml:space="preserve">
+    <value>Αναθέστε μια ένταση αξιολόγησης σε κάθε εναλλακτική</value>
+  </data>
+  <data name="LambdaMaxLabel" xml:space="preserve">
+    <value>Κύρια ιδιοτιμή (λmax)</value>
+  </data>
+  <data name="ConsistencyIndexLabel" xml:space="preserve">
+    <value>Δείκτης συνέπειας (CI)</value>
+  </data>
+  <data name="RandomIndexLabel" xml:space="preserve">
+    <value>Τυχαίος δείκτης (RI)</value>
+  </data>
+  <data name="ConsistencyRatioLabel" xml:space="preserve">
+    <value>Λόγος συνέπειας (CR)</value>
+  </data>
+  <data name="StatusConsistent" xml:space="preserve">
+    <value>Συνεπής</value>
+  </data>
+  <data name="StatusInconsistent" xml:space="preserve">
+    <value>Ασυνεπής</value>
+  </data>
+  <data name="InconsistencyAdvisorTitle" xml:space="preserve">
+    <value>Σύμβουλος ασυνέπειας</value>
+  </data>
+  <data name="InconsistencySuggestionFormat" xml:space="preserve">
+    <value>{0} προς {1}: τρέχον {2}, ιδανικό {3} (απόκλιση {4}x)</value>
+  </data>
+  <data name="WarningMatrixExceedsRiFormat" xml:space="preserve">
+    <value>Η τάξη πίνακα {0} υπερβαίνει το όριο του πίνακα RI του Saaty ({1})· χρησιμοποιείται η μέγιστη τιμή.</value>
+  </data>
+  <data name="RankColumn" xml:space="preserve">
+    <value>Κατάταξη</value>
+  </data>
+  <data name="AlternativeColumn" xml:space="preserve">
+    <value>Εναλλακτική</value>
+  </data>
+  <data name="GlobalScoreColumn" xml:space="preserve">
+    <value>Συνολική βαθμολογία</value>
+  </data>
+  <data name="IdealizedScoreColumn" xml:space="preserve">
+    <value>Ιδανικοποιημένη βαθμολογία</value>
+  </data>
+  <data name="LocalWeightColumn" xml:space="preserve">
+    <value>Τοπικό βάρος</value>
+  </data>
+  <data name="GlobalWeightColumn" xml:space="preserve">
+    <value>Συνολικό βάρος</value>
+  </data>
+  <data name="CriterionColumn" xml:space="preserve">
+    <value>Κριτήριο</value>
+  </data>
+  <data name="CriteriaContributionsTitle" xml:space="preserve">
+    <value>Συνεισφορές κριτηρίων</value>
+  </data>
+  <data name="SensitivityTargetCriterionLabel" xml:space="preserve">
+    <value>Κριτήριο στόχος</value>
+  </data>
+  <data name="SensitivityWeightLabel" xml:space="preserve">
+    <value>Βάρος κριτηρίου</value>
+  </data>
+  <data name="SensitivityCrossoversTitle" xml:space="preserve">
+    <value>Σημεία αναστροφής κατάταξης</value>
+  </data>
+  <data name="SensitivityNoCrossovers" xml:space="preserve">
+    <value>Δεν σημειώνονται αναστροφές κατάταξης στο [0, 1].</value>
+  </data>
+  <data name="SensitivityCrossoverFormat" xml:space="preserve">
+    <value>Τα {0} και {1} ισοβαθμούν στο βάρος {2} (βαθμολογία {3})</value>
+  </data>
+  <data name="ExportFormatPdf" xml:space="preserve">
+    <value>Αναφορά PDF (.pdf)</value>
+  </data>
+  <data name="ExportFormatJson" xml:space="preserve">
+    <value>Δεδομένα JSON (.json)</value>
+  </data>
+  <data name="ExportFormatCsv" xml:space="preserve">
+    <value>Πίνακας CSV (.csv)</value>
+  </data>
+  <data name="ExportFormatExcel" xml:space="preserve">
+    <value>Βιβλίο Excel (.xlsx)</value>
+  </data>
+  <data name="ExportFormatMarkdown" xml:space="preserve">
+    <value>Αναφορά Markdown (.md)</value>
+  </data>
+  <data name="ExportFormatHtml" xml:space="preserve">
+    <value>Αναφορά HTML (.html)</value>
+  </data>
+  <data name="ReportGeneratedOnFormat" xml:space="preserve">
+    <value>Δημιουργήθηκε στις {0}</value>
+  </data>
+  <data name="ReportSectionSummary" xml:space="preserve">
+    <value>Συνοπτική παρουσίαση</value>
+  </data>
+  <data name="ReportSectionHierarchy" xml:space="preserve">
+    <value>Ιεραρχία και βάρη</value>
+  </data>
+  <data name="ReportSectionMatrices" xml:space="preserve">
+    <value>Πίνακες συγκρίσεων και βαθμολογήσεις</value>
+  </data>
+  <data name="ReportSectionGroup" xml:space="preserve">
+    <value>Ομαδικοί αξιολογητές και συναίνεση</value>
+  </data>
+  <data name="ReportSectionSensitivity" xml:space="preserve">
+    <value>Ανάλυση ευαισθησίας</value>
+  </data>
+  <data name="ReportSectionDiagnostics" xml:space="preserve">
+    <value>Διαγνωστικά συνέπειας</value>
+  </data>
+  <data name="ReportFooterNotice" xml:space="preserve">
+    <value>Δημιουργήθηκε από το Analytic Hierarchy Process (AHP) — PolyForm Noncommercial License 1.0.0</value>
+  </data>
+  <data name="ValidationNoCriteria" xml:space="preserve">
+    <value>Προσθέστε τουλάχιστον ένα κριτήριο για την αξιολόγηση της ιεραρχίας.</value>
+  </data>
+  <data name="ValidationNoAlternatives" xml:space="preserve">
+    <value>Προσθέστε τουλάχιστον μία εναλλακτική για τον υπολογισμό της κατάταξης.</value>
+  </data>
+  <data name="ValidationNoEvaluators" xml:space="preserve">
+    <value>Προσθέστε τουλάχιστον έναν αξιολογητή.</value>
+  </data>
+  <data name="ValidationInvalidWeight" xml:space="preserve">
+    <value>Το βάρος αξιολογητή πρέπει να είναι πεπερασμένος θετικός αριθμός.</value>
+  </data>
+  <data name="ValidationMissingIntensities" xml:space="preserve">
+    <value>Ορίστε τουλάχιστον μία ένταση για κάθε τερματικό κριτήριο στη λειτουργία βαθμολόγησης.</value>
+  </data>
+  <data name="UnsavedChangesTitle" xml:space="preserve">
+    <value>Μη αποθηκευμένες αλλαγές</value>
+  </data>
+  <data name="UnsavedChangesPrompt" xml:space="preserve">
+    <value>Υπάρχουν μη αποθηκευμένες αλλαγές. Να γίνει αποθήκευση πριν συνεχίσετε;</value>
+  </data>
+  <data name="ErrorFileLoadFailed" xml:space="preserve">
+    <value>Αποτυχία φόρτωσης του αρχείου.</value>
+  </data>
+  <data name="ErrorFileSaveFailed" xml:space="preserve">
+    <value>Αποτυχία αποθήκευσης του αρχείου.</value>
+  </data>
+  <data name="ErrorExportFailed" xml:space="preserve">
+    <value>Αποτυχία εξαγωγής της αναφοράς.</value>
+  </data>
+</root>

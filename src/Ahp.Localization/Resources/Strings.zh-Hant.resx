@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle" xml:space="preserve">
+    <value>層次分析法 (AHP)</value>
+  </data>
+  <data name="AppSubtitle" xml:space="preserve">
+    <value>多準則決策工作台</value>
+  </data>
+  <data name="NavHierarchy" xml:space="preserve">
+    <value>階層結構</value>
+  </data>
+  <data name="NavEvaluators" xml:space="preserve">
+    <value>評估者</value>
+  </data>
+  <data name="NavComparisons" xml:space="preserve">
+    <value>成對比較</value>
+  </data>
+  <data name="NavResults" xml:space="preserve">
+    <value>結果</value>
+  </data>
+  <data name="NavSensitivity" xml:space="preserve">
+    <value>敏感度分析</value>
+  </data>
+  <data name="ActionNew" xml:space="preserve">
+    <value>新增</value>
+  </data>
+  <data name="ActionOpen" xml:space="preserve">
+    <value>開啟</value>
+  </data>
+  <data name="ActionSave" xml:space="preserve">
+    <value>儲存</value>
+  </data>
+  <data name="ActionSaveAs" xml:space="preserve">
+    <value>另存新檔</value>
+  </data>
+  <data name="ActionUndo" xml:space="preserve">
+    <value>復原</value>
+  </data>
+  <data name="ActionRedo" xml:space="preserve">
+    <value>重做</value>
+  </data>
+  <data name="ActionExport" xml:space="preserve">
+    <value>匯出</value>
+  </data>
+  <data name="ActionAdd" xml:space="preserve">
+    <value>新增</value>
+  </data>
+  <data name="ActionRemove" xml:space="preserve">
+    <value>移除</value>
+  </data>
+  <data name="ActionReset" xml:space="preserve">
+    <value>重設</value>
+  </data>
+  <data name="ActionImportEvaluator" xml:space="preserve">
+    <value>匯入評估者</value>
+  </data>
+  <data name="ActionExportEvaluator" xml:space="preserve">
+    <value>匯出評估者</value>
+  </data>
+  <data name="ActionApply" xml:space="preserve">
+    <value>套用</value>
+  </data>
+  <data name="ActionCancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="ActionClose" xml:space="preserve">
+    <value>關閉</value>
+  </data>
+  <data name="ThemeLabel" xml:space="preserve">
+    <value>佈景主題</value>
+  </data>
+  <data name="ThemeSystem" xml:space="preserve">
+    <value>系統</value>
+  </data>
+  <data name="ThemeLight" xml:space="preserve">
+    <value>淺色</value>
+  </data>
+  <data name="ThemeDark" xml:space="preserve">
+    <value>深色</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>語言</value>
+  </data>
+  <data name="ExportLanguageLabel" xml:space="preserve">
+    <value>報告語言</value>
+  </data>
+  <data name="ModeLabel" xml:space="preserve">
+    <value>評估模式</value>
+  </data>
+  <data name="ModeRelative" xml:space="preserve">
+    <value>相對比較（成對）</value>
+  </data>
+  <data name="ModeRatings" xml:space="preserve">
+    <value>絕對評級（評分）</value>
+  </data>
+  <data name="MethodLabel" xml:space="preserve">
+    <value>權重計算方法</value>
+  </data>
+  <data name="MethodEigenvector" xml:space="preserve">
+    <value>主特徵向量法</value>
+  </data>
+  <data name="MethodRgmm" xml:space="preserve">
+    <value>列幾何平均法 (RGMM)</value>
+  </data>
+  <data name="SynthesisLabel" xml:space="preserve">
+    <value>綜合模式</value>
+  </data>
+  <data name="SynthesisDistributive" xml:space="preserve">
+    <value>分配型</value>
+  </data>
+  <data name="SynthesisIdeal" xml:space="preserve">
+    <value>理想型</value>
+  </data>
+  <data name="GroupMethodLabel" xml:space="preserve">
+    <value>群體彙總</value>
+  </data>
+  <data name="GroupMethodAij" xml:space="preserve">
+    <value>AIJ（判斷矩陣彙總）</value>
+  </data>
+  <data name="GroupMethodAipGeometric" xml:space="preserve">
+    <value>AIP（優先權幾何平均）</value>
+  </data>
+  <data name="GroupMethodAipArithmetic" xml:space="preserve">
+    <value>AIP（優先權算術平均）</value>
+  </data>
+  <data name="ConsistencyThresholdLabel" xml:space="preserve">
+    <value>一致性閾值 (CR)</value>
+  </data>
+  <data name="ProjectTitleLabel" xml:space="preserve">
+    <value>專案標題</value>
+  </data>
+  <data name="ProjectDescriptionLabel" xml:space="preserve">
+    <value>說明</value>
+  </data>
+  <data name="GoalLabel" xml:space="preserve">
+    <value>決策目標</value>
+  </data>
+  <data name="CriteriaLabel" xml:space="preserve">
+    <value>準則</value>
+  </data>
+  <data name="SubCriteriaLabel" xml:space="preserve">
+    <value>子準則</value>
+  </data>
+  <data name="AlternativesLabel" xml:space="preserve">
+    <value>替代方案</value>
+  </data>
+  <data name="IntensitiesLabel" xml:space="preserve">
+    <value>評級等級</value>
+  </data>
+  <data name="AddCriterion" xml:space="preserve">
+    <value>新增準則</value>
+  </data>
+  <data name="AddSubCriterion" xml:space="preserve">
+    <value>新增子準則</value>
+  </data>
+  <data name="AddAlternative" xml:space="preserve">
+    <value>新增方案</value>
+  </data>
+  <data name="AddIntensity" xml:space="preserve">
+    <value>新增等級</value>
+  </data>
+  <data name="EvaluatorsLabel" xml:space="preserve">
+    <value>評估者</value>
+  </data>
+  <data name="ActiveEvaluatorLabel" xml:space="preserve">
+    <value>目前評估者</value>
+  </data>
+  <data name="EvaluatorNameLabel" xml:space="preserve">
+    <value>評估者姓名</value>
+  </data>
+  <data name="EvaluatorRoleLabel" xml:space="preserve">
+    <value>角色 / 備註</value>
+  </data>
+  <data name="EvaluatorWeightLabel" xml:space="preserve">
+    <value>權重</value>
+  </data>
+  <data name="GroupConsensusLabel" xml:space="preserve">
+    <value>群體共識度</value>
+  </data>
+  <data name="AddEvaluator" xml:space="preserve">
+    <value>新增評估者</value>
+  </data>
+  <data name="EvaluatorImportSuccess" xml:space="preserve">
+    <value>已成功匯入評估者封包。</value>
+  </data>
+  <data name="EvaluatorHashMismatch" xml:space="preserve">
+    <value>該評估者封包與目前專案的階層結構不相符。</value>
+  </data>
+  <data name="ComparisonViewSlider" xml:space="preserve">
+    <value>滑桿檢視</value>
+  </data>
+  <data name="ComparisonViewMatrix" xml:space="preserve">
+    <value>矩陣檢視</value>
+  </data>
+  <data name="SaatyScale1" xml:space="preserve">
+    <value>同等重要</value>
+  </data>
+  <data name="SaatyScale2" xml:space="preserve">
+    <value>略微重要</value>
+  </data>
+  <data name="SaatyScale3" xml:space="preserve">
+    <value>中等重要</value>
+  </data>
+  <data name="SaatyScale4" xml:space="preserve">
+    <value>介於中等與強之間</value>
+  </data>
+  <data name="SaatyScale5" xml:space="preserve">
+    <value>強重要</value>
+  </data>
+  <data name="SaatyScale6" xml:space="preserve">
+    <value>介於強與極強之間</value>
+  </data>
+  <data name="SaatyScale7" xml:space="preserve">
+    <value>很強重要</value>
+  </data>
+  <data name="SaatyScale8" xml:space="preserve">
+    <value>介於很強與絕對之間</value>
+  </data>
+  <data name="SaatyScale9" xml:space="preserve">
+    <value>絕對重要</value>
+  </data>
+  <data name="ComparisonPromptFormat" xml:space="preserve">
+    <value>比較 {0} 相對於 {1}</value>
+  </data>
+  <data name="AssignRatingPrompt" xml:space="preserve">
+    <value>請為每個替代方案指派評級等級</value>
+  </data>
+  <data name="LambdaMaxLabel" xml:space="preserve">
+    <value>最大特徵值 (λmax)</value>
+  </data>
+  <data name="ConsistencyIndexLabel" xml:space="preserve">
+    <value>一致性指標 (CI)</value>
+  </data>
+  <data name="RandomIndexLabel" xml:space="preserve">
+    <value>隨機一致性指標 (RI)</value>
+  </data>
+  <data name="ConsistencyRatioLabel" xml:space="preserve">
+    <value>一致性比率 (CR)</value>
+  </data>
+  <data name="StatusConsistent" xml:space="preserve">
+    <value>一致</value>
+  </data>
+  <data name="StatusInconsistent" xml:space="preserve">
+    <value>不一致</value>
+  </data>
+  <data name="InconsistencyAdvisorTitle" xml:space="preserve">
+    <value>一致性改善建議</value>
+  </data>
+  <data name="InconsistencySuggestionFormat" xml:space="preserve">
+    <value>{0} 對比 {1}：目前值 {2}，理想值 {3}（偏差 {4}x）</value>
+  </data>
+  <data name="WarningMatrixExceedsRiFormat" xml:space="preserve">
+    <value>矩陣階數 {0} 超過 Saaty RI 表上限 ({1})；已採用最大表值。</value>
+  </data>
+  <data name="RankColumn" xml:space="preserve">
+    <value>排名</value>
+  </data>
+  <data name="AlternativeColumn" xml:space="preserve">
+    <value>替代方案</value>
+  </data>
+  <data name="GlobalScoreColumn" xml:space="preserve">
+    <value>總體分數</value>
+  </data>
+  <data name="IdealizedScoreColumn" xml:space="preserve">
+    <value>理想化分數</value>
+  </data>
+  <data name="LocalWeightColumn" xml:space="preserve">
+    <value>局部權重</value>
+  </data>
+  <data name="GlobalWeightColumn" xml:space="preserve">
+    <value>全域權重</value>
+  </data>
+  <data name="CriterionColumn" xml:space="preserve">
+    <value>準則</value>
+  </data>
+  <data name="CriteriaContributionsTitle" xml:space="preserve">
+    <value>準則貢獻</value>
+  </data>
+  <data name="SensitivityTargetCriterionLabel" xml:space="preserve">
+    <value>目標準則</value>
+  </data>
+  <data name="SensitivityWeightLabel" xml:space="preserve">
+    <value>準則權重</value>
+  </data>
+  <data name="SensitivityCrossoversTitle" xml:space="preserve">
+    <value>排名反轉交叉點</value>
+  </data>
+  <data name="SensitivityNoCrossovers" xml:space="preserve">
+    <value>在 [0, 1] 範圍內未發生排名反轉。</value>
+  </data>
+  <data name="SensitivityCrossoverFormat" xml:space="preserve">
+    <value>{0} 與 {1} 在權重 {2} 處並列（分數 {3}）</value>
+  </data>
+  <data name="ExportFormatPdf" xml:space="preserve">
+    <value>PDF 報告 (.pdf)</value>
+  </data>
+  <data name="ExportFormatJson" xml:space="preserve">
+    <value>JSON 資料 (.json)</value>
+  </data>
+  <data name="ExportFormatCsv" xml:space="preserve">
+    <value>CSV 表格 (.csv)</value>
+  </data>
+  <data name="ExportFormatExcel" xml:space="preserve">
+    <value>Excel 活頁簿 (.xlsx)</value>
+  </data>
+  <data name="ExportFormatMarkdown" xml:space="preserve">
+    <value>Markdown 報告 (.md)</value>
+  </data>
+  <data name="ExportFormatHtml" xml:space="preserve">
+    <value>HTML 報告 (.html)</value>
+  </data>
+  <data name="ReportGeneratedOnFormat" xml:space="preserve">
+    <value>產生時間：{0}</value>
+  </data>
+  <data name="ReportSectionSummary" xml:space="preserve">
+    <value>執行摘要</value>
+  </data>
+  <data name="ReportSectionHierarchy" xml:space="preserve">
+    <value>階層結構與權重</value>
+  </data>
+  <data name="ReportSectionMatrices" xml:space="preserve">
+    <value>成對比較矩陣與評級</value>
+  </data>
+  <data name="ReportSectionGroup" xml:space="preserve">
+    <value>群體評估者與共識度</value>
+  </data>
+  <data name="ReportSectionSensitivity" xml:space="preserve">
+    <value>敏感度分析</value>
+  </data>
+  <data name="ReportSectionDiagnostics" xml:space="preserve">
+    <value>一致性診斷</value>
+  </data>
+  <data name="ReportFooterNotice" xml:space="preserve">
+    <value>由 Analytic Hierarchy Process (AHP) 產生 — PolyForm Noncommercial License 1.0.0</value>
+  </data>
+  <data name="ValidationNoCriteria" xml:space="preserve">
+    <value>請至少新增一個準則以評估階層結構。</value>
+  </data>
+  <data name="ValidationNoAlternatives" xml:space="preserve">
+    <value>請至少新增一個替代方案以計算排名。</value>
+  </data>
+  <data name="ValidationNoEvaluators" xml:space="preserve">
+    <value>請至少新增一位評估者。</value>
+  </data>
+  <data name="ValidationInvalidWeight" xml:space="preserve">
+    <value>評估者權重必須是有限的正數。</value>
+  </data>
+  <data name="ValidationMissingIntensities" xml:space="preserve">
+    <value>在絕對評級模式下，請為每個葉準則定義至少一個評級等級。</value>
+  </data>
+  <data name="UnsavedChangesTitle" xml:space="preserve">
+    <value>未儲存的變更</value>
+  </data>
+  <data name="UnsavedChangesPrompt" xml:space="preserve">
+    <value>有未儲存的變更。是否於繼續前儲存？</value>
+  </data>
+  <data name="ErrorFileLoadFailed" xml:space="preserve">
+    <value>檔案載入失敗。</value>
+  </data>
+  <data name="ErrorFileSaveFailed" xml:space="preserve">
+    <value>檔案儲存失敗。</value>
+  </data>
+  <data name="ErrorExportFailed" xml:space="preserve">
+    <value>報告匯出失敗。</value>
+  </data>
+</root>

@@ -1,0 +1,86 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:Ahp.App.ViewModels"
+             x:Class="Ahp.App.Views.EvaluatorsView"
+             x:DataType="vm:MainViewModel">
+  <ScrollViewer Padding="18">
+    <StackPanel Spacing="14">
+      <!-- Group Settings & Consensus -->
+      <Border Classes="card">
+        <Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="18">
+          <StackPanel Grid.Column="0" MaxWidth="420" HorizontalAlignment="Left">
+            <TextBlock Classes="field-label" Text="{Binding Loc.GroupMethodLabel}" />
+            <ComboBox ItemsSource="{Binding GroupAggregationOptions}"
+                      SelectedItem="{Binding SelectedGroupAggregationOption}"
+                      MinWidth="280">
+              <ComboBox.ItemTemplate>
+                <DataTemplate x:DataType="vm:IChoiceOption">
+                  <TextBlock Text="{Binding Label}" />
+                </DataTemplate>
+              </ComboBox.ItemTemplate>
+            </ComboBox>
+          </StackPanel>
+
+          <StackPanel Grid.Column="1" VerticalAlignment="Center">
+            <TextBlock Classes="field-label" Text="{Binding Loc.GroupConsensusLabel}" />
+            <TextBlock Text="{Binding GroupConsensusText}" FontSize="20" FontWeight="Bold" />
+          </StackPanel>
+
+          <StackPanel Grid.Column="2" Orientation="Horizontal" Spacing="8" VerticalAlignment="Center">
+            <Button Content="{Binding Loc.ActionImportEvaluator}" Command="{Binding ImportEvaluatorPackageCommand}" />
+            <Button Content="{Binding Loc.ActionExportEvaluator}" Command="{Binding ExportEvaluatorPackageCommand}" />
+          </StackPanel>
+        </Grid>
+      </Border>
+
+      <!-- Evaluator List & Profile Editor -->
+      <Grid ColumnDefinitions="1.4*,*" ColumnSpacing="14">
+        <Border Grid.Column="0" Classes="card">
+          <StackPanel Spacing="10">
+            <TextBlock Classes="section-title" Text="{Binding Loc.EvaluatorsLabel}" />
+            <ListBox ItemsSource="{Binding EvaluatorRows}"
+                     SelectedItem="{Binding SelectedEvaluator}"
+                     MinHeight="200">
+              <ListBox.ItemTemplate>
+                <DataTemplate x:DataType="vm:EvaluatorRowViewModel">
+                  <Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="12">
+                    <StackPanel Grid.Column="0">
+                      <TextBlock Text="{Binding Name}" FontWeight="SemiBold" />
+                      <TextBlock Text="{Binding RoleOrNote}" FontSize="11.5" Opacity="0.7" />
+                    </StackPanel>
+                    <TextBlock Grid.Column="1" Text="{Binding NormalizedWeightText}" VerticalAlignment="Center" />
+                    <TextBlock Grid.Column="2" Text="{Binding MaxCrText}" FontSize="12" Opacity="0.8" VerticalAlignment="Center" />
+                  </Grid>
+                </DataTemplate>
+              </ListBox.ItemTemplate>
+            </ListBox>
+          </StackPanel>
+        </Border>
+
+        <Border Grid.Column="1" Classes="card">
+          <StackPanel Spacing="10">
+            <TextBlock Classes="section-title" Text="{Binding Loc.ActiveEvaluatorLabel}" />
+            <StackPanel>
+              <TextBlock Classes="field-label" Text="{Binding Loc.EvaluatorNameLabel}" />
+              <TextBox Text="{Binding EvaluatorNameInput}" />
+            </StackPanel>
+            <StackPanel>
+              <TextBlock Classes="field-label" Text="{Binding Loc.EvaluatorRoleLabel}" />
+              <TextBox Text="{Binding EvaluatorRoleInput}" />
+            </StackPanel>
+            <StackPanel>
+              <TextBlock Classes="field-label" Text="{Binding Loc.EvaluatorWeightLabel}" />
+              <NumericUpDown Value="{Binding EvaluatorWeightInput}" Minimum="0.01" Increment="0.5" FormatString="F2" />
+            </StackPanel>
+
+            <WrapPanel Orientation="Horizontal" ItemSpacing="8" LineSpacing="6" Margin="0,6,0,0">
+              <Button Content="{Binding Loc.AddEvaluator}" Command="{Binding AddEvaluatorCommand}" />
+              <Button Content="{Binding Loc.ActionApply}" Command="{Binding UpdateSelectedEvaluatorCommand}" />
+              <Button Content="{Binding Loc.ActionRemove}" Command="{Binding RemoveSelectedEvaluatorCommand}" />
+            </WrapPanel>
+          </StackPanel>
+        </Border>
+      </Grid>
+    </StackPanel>
+  </ScrollViewer>
+</UserControl>

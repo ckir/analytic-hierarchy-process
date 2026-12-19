@@ -1,0 +1,74 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:Ahp.App.ViewModels"
+             xmlns:controls="clr-namespace:Ahp.App.Controls"
+             x:Class="Ahp.App.Views.ResultsView"
+             x:DataType="vm:MainViewModel">
+  <ScrollViewer Padding="18">
+    <StackPanel Spacing="14">
+      <Grid ColumnDefinitions="*,*" ColumnSpacing="14">
+        <!-- Priority Bar Chart -->
+        <Border Grid.Column="0" Classes="card">
+          <controls:SkiaChartControl x:Name="PriorityChart" Height="270" />
+        </Border>
+
+        <!-- Stacked Contribution Chart -->
+        <Border Grid.Column="1" Classes="card">
+          <controls:SkiaChartControl x:Name="ContributionChart" Height="270" />
+        </Border>
+      </Grid>
+
+      <!-- Ranked Alternatives Table -->
+      <Border Classes="card">
+        <StackPanel Spacing="8">
+          <TextBlock Classes="section-title" Text="{Binding Loc.NavResults}" />
+          <Grid ColumnDefinitions="64,*,130,130" ColumnSpacing="10" Margin="4,0">
+            <TextBlock Grid.Column="0" Text="{Binding Loc.RankColumn}" FontWeight="SemiBold" />
+            <TextBlock Grid.Column="1" Text="{Binding Loc.AlternativeColumn}" FontWeight="SemiBold" />
+            <TextBlock Grid.Column="2" Text="{Binding Loc.GlobalScoreColumn}" FontWeight="SemiBold" HorizontalAlignment="Right" />
+            <TextBlock Grid.Column="3" Text="{Binding Loc.IdealizedScoreColumn}" FontWeight="SemiBold" HorizontalAlignment="Right" />
+          </Grid>
+          <Separator />
+          <ItemsControl ItemsSource="{Binding RankedAlternativeRows}">
+            <ItemsControl.ItemTemplate>
+              <DataTemplate x:DataType="vm:RankedAlternativeRowViewModel">
+                <Grid ColumnDefinitions="64,*,130,130" ColumnSpacing="10" Margin="4,5">
+                  <TextBlock Grid.Column="0" Text="{Binding Rank}" FontWeight="Bold" />
+                  <TextBlock Grid.Column="1" Text="{Binding Name}" />
+                  <TextBlock Grid.Column="2" Text="{Binding GlobalScoreText}" FontWeight="SemiBold" HorizontalAlignment="Right" />
+                  <TextBlock Grid.Column="3" Text="{Binding IdealizedScoreText}" HorizontalAlignment="Right" />
+                </Grid>
+              </DataTemplate>
+            </ItemsControl.ItemTemplate>
+          </ItemsControl>
+        </StackPanel>
+      </Border>
+
+      <!-- Criteria Weights Table -->
+      <Border Classes="card">
+        <StackPanel Spacing="8">
+          <TextBlock Classes="section-title" Text="{Binding Loc.CriteriaLabel}" />
+          <Grid ColumnDefinitions="*,120,120,100" ColumnSpacing="10" Margin="4,0">
+            <TextBlock Grid.Column="0" Text="{Binding Loc.CriterionColumn}" FontWeight="SemiBold" />
+            <TextBlock Grid.Column="1" Text="{Binding Loc.LocalWeightColumn}" FontWeight="SemiBold" HorizontalAlignment="Right" />
+            <TextBlock Grid.Column="2" Text="{Binding Loc.GlobalWeightColumn}" FontWeight="SemiBold" HorizontalAlignment="Right" />
+            <TextBlock Grid.Column="3" Text="CR" FontWeight="SemiBold" HorizontalAlignment="Right" />
+          </Grid>
+          <Separator />
+          <ItemsControl ItemsSource="{Binding CriteriaRows}">
+            <ItemsControl.ItemTemplate>
+              <DataTemplate x:DataType="vm:CriterionRowViewModel">
+                <Grid ColumnDefinitions="*,120,120,100" ColumnSpacing="10" Margin="4,4">
+                  <TextBlock Grid.Column="0" Text="{Binding Name}" Margin="{Binding IndentMargin}" />
+                  <TextBlock Grid.Column="1" Text="{Binding LocalWeightText}" HorizontalAlignment="Right" />
+                  <TextBlock Grid.Column="2" Text="{Binding GlobalWeightText}" FontWeight="SemiBold" HorizontalAlignment="Right" />
+                  <TextBlock Grid.Column="3" Text="{Binding ConsistencyText}" HorizontalAlignment="Right" Opacity="0.8" />
+                </Grid>
+              </DataTemplate>
+            </ItemsControl.ItemTemplate>
+          </ItemsControl>
+        </StackPanel>
+      </Border>
+    </StackPanel>
+  </ScrollViewer>
+</UserControl>

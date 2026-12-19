@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle" xml:space="preserve">
+    <value>Метод анализа иерархий (AHP)</value>
+  </data>
+  <data name="AppSubtitle" xml:space="preserve">
+    <value>Рабочая среда многокритериальных решений</value>
+  </data>
+  <data name="NavHierarchy" xml:space="preserve">
+    <value>Иерархия</value>
+  </data>
+  <data name="NavEvaluators" xml:space="preserve">
+    <value>Эксперты</value>
+  </data>
+  <data name="NavComparisons" xml:space="preserve">
+    <value>Сравнения</value>
+  </data>
+  <data name="NavResults" xml:space="preserve">
+    <value>Результаты</value>
+  </data>
+  <data name="NavSensitivity" xml:space="preserve">
+    <value>Чувствительность</value>
+  </data>
+  <data name="ActionNew" xml:space="preserve">
+    <value>Создать</value>
+  </data>
+  <data name="ActionOpen" xml:space="preserve">
+    <value>Открыть</value>
+  </data>
+  <data name="ActionSave" xml:space="preserve">
+    <value>Сохранить</value>
+  </data>
+  <data name="ActionSaveAs" xml:space="preserve">
+    <value>Сохранить как</value>
+  </data>
+  <data name="ActionUndo" xml:space="preserve">
+    <value>Отменить</value>
+  </data>
+  <data name="ActionRedo" xml:space="preserve">
+    <value>Повторить</value>
+  </data>
+  <data name="ActionExport" xml:space="preserve">
+    <value>Экспорт</value>
+  </data>
+  <data name="ActionAdd" xml:space="preserve">
+    <value>Добавить</value>
+  </data>
+  <data name="ActionRemove" xml:space="preserve">
+    <value>Удалить</value>
+  </data>
+  <data name="ActionReset" xml:space="preserve">
+    <value>Сбросить</value>
+  </data>
+  <data name="ActionImportEvaluator" xml:space="preserve">
+    <value>Импорт эксперта</value>
+  </data>
+  <data name="ActionExportEvaluator" xml:space="preserve">
+    <value>Экспорт эксперта</value>
+  </data>
+  <data name="ActionApply" xml:space="preserve">
+    <value>Применить</value>
+  </data>
+  <data name="ActionCancel" xml:space="preserve">
+    <value>Отмена</value>
+  </data>
+  <data name="ActionClose" xml:space="preserve">
+    <value>Закрыть</value>
+  </data>
+  <data name="ThemeLabel" xml:space="preserve">
+    <value>Тема</value>
+  </data>
+  <data name="ThemeSystem" xml:space="preserve">
+    <value>Системная</value>
+  </data>
+  <data name="ThemeLight" xml:space="preserve">
+    <value>Светлая</value>
+  </data>
+  <data name="ThemeDark" xml:space="preserve">
+    <value>Тёмная</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>Язык</value>
+  </data>
+  <data name="ExportLanguageLabel" xml:space="preserve">
+    <value>Язык отчёта</value>
+  </data>
+  <data name="ModeLabel" xml:space="preserve">
+    <value>Режим оценки</value>
+  </data>
+  <data name="ModeRelative" xml:space="preserve">
+    <value>Относительный (парный)</value>
+  </data>
+  <data name="ModeRatings" xml:space="preserve">
+    <value>Рейтинги (абсолютный)</value>
+  </data>
+  <data name="MethodLabel" xml:space="preserve">
+    <value>Метод приоритетов</value>
+  </data>
+  <data name="MethodEigenvector" xml:space="preserve">
+    <value>Главный собственный вектор</value>
+  </data>
+  <data name="MethodRgmm" xml:space="preserve">
+    <value>Среднее геометрическое строк (RGMM)</value>
+  </data>
+  <data name="SynthesisLabel" xml:space="preserve">
+    <value>Режим синтеза</value>
+  </data>
+  <data name="SynthesisDistributive" xml:space="preserve">
+    <value>Дистрибутивный</value>
+  </data>
+  <data name="SynthesisIdeal" xml:space="preserve">
+    <value>Идеальный</value>
+  </data>
+  <data name="GroupMethodLabel" xml:space="preserve">
+    <value>Групповая агрегация</value>
+  </data>
+  <data name="GroupMethodAij" xml:space="preserve">
+    <value>AIJ (индивидуальные суждения)</value>
+  </data>
+  <data name="GroupMethodAipGeometric" xml:space="preserve">
+    <value>AIP (приоритеты — геом.)</value>
+  </data>
+  <data name="GroupMethodAipArithmetic" xml:space="preserve">
+    <value>AIP (приоритеты — арифм.)</value>
+  </data>
+  <data name="ConsistencyThresholdLabel" xml:space="preserve">
+    <value>Порог согласованности (CR)</value>
+  </data>
+  <data name="ProjectTitleLabel" xml:space="preserve">
+    <value>Название проекта</value>
+  </data>
+  <data name="ProjectDescriptionLabel" xml:space="preserve">
+    <value>Описание</value>
+  </data>
+  <data name="GoalLabel" xml:space="preserve">
+    <value>Цель решения</value>
+  </data>
+  <data name="CriteriaLabel" xml:space="preserve">
+    <value>Критерии</value>
+  </data>
+  <data name="SubCriteriaLabel" xml:space="preserve">
+    <value>Подкритерии</value>
+  </data>
+  <data name="AlternativesLabel" xml:space="preserve">
+    <value>Альтернативы</value>
+  </data>
+  <data name="IntensitiesLabel" xml:space="preserve">
+    <value>Градации оценок</value>
+  </data>
+  <data name="AddCriterion" xml:space="preserve">
+    <value>Добавить критерий</value>
+  </data>
+  <data name="AddSubCriterion" xml:space="preserve">
+    <value>Добавить подкритерий</value>
+  </data>
+  <data name="AddAlternative" xml:space="preserve">
+    <value>Добавить альтернативу</value>
+  </data>
+  <data name="AddIntensity" xml:space="preserve">
+    <value>Добавить градацию</value>
+  </data>
+  <data name="EvaluatorsLabel" xml:space="preserve">
+    <value>Эксперты</value>
+  </data>
+  <data name="ActiveEvaluatorLabel" xml:space="preserve">
+    <value>Активный эксперт</value>
+  </data>
+  <data name="EvaluatorNameLabel" xml:space="preserve">
+    <value>Имя эксперта</value>
+  </data>
+  <data name="EvaluatorRoleLabel" xml:space="preserve">
+    <value>Роль / примечание</value>
+  </data>
+  <data name="EvaluatorWeightLabel" xml:space="preserve">
+    <value>Вес</value>
+  </data>
+  <data name="GroupConsensusLabel" xml:space="preserve">
+    <value>Групповой консенсус</value>
+  </data>
+  <data name="AddEvaluator" xml:space="preserve">
+    <value>Добавить эксперта</value>
+  </data>
+  <data name="EvaluatorImportSuccess" xml:space="preserve">
+    <value>Пакет эксперта успешно импортирован.</value>
+  </data>
+  <data name="EvaluatorHashMismatch" xml:space="preserve">
+    <value>Пакет эксперта не соответствует текущей структуре иерархии проекта.</value>
+  </data>
+  <data name="ComparisonViewSlider" xml:space="preserve">
+    <value>Ползунки</value>
+  </data>
+  <data name="ComparisonViewMatrix" xml:space="preserve">
+    <value>Матрица</value>
+  </data>
+  <data name="SaatyScale1" xml:space="preserve">
+    <value>Равная важность</value>
+  </data>
+  <data name="SaatyScale2" xml:space="preserve">
+    <value>Слабая важность</value>
+  </data>
+  <data name="SaatyScale3" xml:space="preserve">
+    <value>Умеренная важность</value>
+  </data>
+  <data name="SaatyScale4" xml:space="preserve">
+    <value>Умеренная до сильной</value>
+  </data>
+  <data name="SaatyScale5" xml:space="preserve">
+    <value>Сильная важность</value>
+  </data>
+  <data name="SaatyScale6" xml:space="preserve">
+    <value>Сильная до очень сильной</value>
+  </data>
+  <data name="SaatyScale7" xml:space="preserve">
+    <value>Очень сильная важность</value>
+  </data>
+  <data name="SaatyScale8" xml:space="preserve">
+    <value>Очень-очень сильная</value>
+  </data>
+  <data name="SaatyScale9" xml:space="preserve">
+    <value>Абсолютное превосходство</value>
+  </data>
+  <data name="ComparisonPromptFormat" xml:space="preserve">
+    <value>Сравните {0} относительно {1}</value>
+  </data>
+  <data name="AssignRatingPrompt" xml:space="preserve">
+    <value>Назначьте градацию каждой альтернативе</value>
+  </data>
+  <data name="LambdaMaxLabel" xml:space="preserve">
+    <value>Главное собственное число (λmax)</value>
+  </data>
+  <data name="ConsistencyIndexLabel" xml:space="preserve">
+    <value>Индекс согласованности (CI)</value>
+  </data>
+  <data name="RandomIndexLabel" xml:space="preserve">
+    <value>Случайный индекс (RI)</value>
+  </data>
+  <data name="ConsistencyRatioLabel" xml:space="preserve">
+    <value>Отношение согласованности (CR)</value>
+  </data>
+  <data name="StatusConsistent" xml:space="preserve">
+    <value>Согласована</value>
+  </data>
+  <data name="StatusInconsistent" xml:space="preserve">
+    <value>Несогласована</value>
+  </data>
+  <data name="InconsistencyAdvisorTitle" xml:space="preserve">
+    <value>Анализ несогласованности</value>
+  </data>
+  <data name="InconsistencySuggestionFormat" xml:space="preserve">
+    <value>{0} против {1}: текущее {2}, идеальное {3} (отклонение {4}x)</value>
+  </data>
+  <data name="WarningMatrixExceedsRiFormat" xml:space="preserve">
+    <value>Порядок матрицы {0} превышает таблицу RI Саати ({1}); используется максимальное значение.</value>
+  </data>
+  <data name="RankColumn" xml:space="preserve">
+    <value>Ранг</value>
+  </data>
+  <data name="AlternativeColumn" xml:space="preserve">
+    <value>Альтернатива</value>
+  </data>
+  <data name="GlobalScoreColumn" xml:space="preserve">
+    <value>Глобальная оценка</value>
+  </data>
+  <data name="IdealizedScoreColumn" xml:space="preserve">
+    <value>Идеализированная оценка</value>
+  </data>
+  <data name="LocalWeightColumn" xml:space="preserve">
+    <value>Локальный вес</value>
+  </data>
+  <data name="GlobalWeightColumn" xml:space="preserve">
+    <value>Глобальный вес</value>
+  </data>
+  <data name="CriterionColumn" xml:space="preserve">
+    <value>Критерий</value>
+  </data>
+  <data name="CriteriaContributionsTitle" xml:space="preserve">
+    <value>Вклад критериев</value>
+  </data>
+  <data name="SensitivityTargetCriterionLabel" xml:space="preserve">
+    <value>Целевой критерий</value>
+  </data>
+  <data name="SensitivityWeightLabel" xml:space="preserve">
+    <value>Вес критерия</value>
+  </data>
+  <data name="SensitivityCrossoversTitle" xml:space="preserve">
+    <value>Точки смены рангов</value>
+  </data>
+  <data name="SensitivityNoCrossovers" xml:space="preserve">
+    <value>На интервале [0, 1] смена рангов не происходит.</value>
+  </data>
+  <data name="SensitivityCrossoverFormat" xml:space="preserve">
+    <value>{0} и {1} равны при весе {2} (оценка {3})</value>
+  </data>
+  <data name="ExportFormatPdf" xml:space="preserve">
+    <value>Отчёт PDF (.pdf)</value>
+  </data>
+  <data name="ExportFormatJson" xml:space="preserve">
+    <value>Данные JSON (.json)</value>
+  </data>
+  <data name="ExportFormatCsv" xml:space="preserve">
+    <value>Таблица CSV (.csv)</value>
+  </data>
+  <data name="ExportFormatExcel" xml:space="preserve">
+    <value>Книга Excel (.xlsx)</value>
+  </data>
+  <data name="ExportFormatMarkdown" xml:space="preserve">
+    <value>Отчёт Markdown (.md)</value>
+  </data>
+  <data name="ExportFormatHtml" xml:space="preserve">
+    <value>Отчёт HTML (.html)</value>
+  </data>
+  <data name="ReportGeneratedOnFormat" xml:space="preserve">
+    <value>Сформировано: {0}</value>
+  </data>
+  <data name="ReportSectionSummary" xml:space="preserve">
+    <value>Краткое резюме</value>
+  </data>
+  <data name="ReportSectionHierarchy" xml:space="preserve">
+    <value>Иерархия и веса</value>
+  </data>
+  <data name="ReportSectionMatrices" xml:space="preserve">
+    <value>Парные матрицы и рейтинги</value>
+  </data>
+  <data name="ReportSectionGroup" xml:space="preserve">
+    <value>Эксперты и консенсус</value>
+  </data>
+  <data name="ReportSectionSensitivity" xml:space="preserve">
+    <value>Анализ чувствительности</value>
+  </data>
+  <data name="ReportSectionDiagnostics" xml:space="preserve">
+    <value>Диагностика согласованности</value>
+  </data>
+  <data name="ReportFooterNotice" xml:space="preserve">
+    <value>Создано в Analytic Hierarchy Process (AHP) — PolyForm Noncommercial License 1.0.0</value>
+  </data>
+  <data name="ValidationNoCriteria" xml:space="preserve">
+    <value>Добавьте хотя бы один критерий для оценки иерархии.</value>
+  </data>
+  <data name="ValidationNoAlternatives" xml:space="preserve">
+    <value>Добавьте хотя бы одну альтернативу для расчёта рейтинга.</value>
+  </data>
+  <data name="ValidationNoEvaluators" xml:space="preserve">
+    <value>Добавьте хотя бы одного эксперта.</value>
+  </data>
+  <data name="ValidationInvalidWeight" xml:space="preserve">
+    <value>Вес эксперта должен быть конечным положительным числом.</value>
+  </data>
+  <data name="ValidationMissingIntensities" xml:space="preserve">
+    <value>Задайте хотя бы одну градацию для каждого листового критерия в режиме рейтингов.</value>
+  </data>
+  <data name="UnsavedChangesTitle" xml:space="preserve">
+    <value>Несохранённые изменения</value>
+  </data>
+  <data name="UnsavedChangesPrompt" xml:space="preserve">
+    <value>Есть несохранённые изменения. Сохранить перед продолжением?</value>
+  </data>
+  <data name="ErrorFileLoadFailed" xml:space="preserve">
+    <value>Не удалось загрузить файл.</value>
+  </data>
+  <data name="ErrorFileSaveFailed" xml:space="preserve">
+    <value>Не удалось сохранить файл.</value>
+  </data>
+  <data name="ErrorExportFailed" xml:space="preserve">
+    <value>Не удалось экспортировать отчёт.</value>
+  </data>
+</root>

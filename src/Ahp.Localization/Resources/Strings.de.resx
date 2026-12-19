@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle" xml:space="preserve">
+    <value>Analytischer Hierarchieprozess (AHP)</value>
+  </data>
+  <data name="AppSubtitle" xml:space="preserve">
+    <value>Multikriterielle Entscheidungsplattform</value>
+  </data>
+  <data name="NavHierarchy" xml:space="preserve">
+    <value>Hierarchie</value>
+  </data>
+  <data name="NavEvaluators" xml:space="preserve">
+    <value>Bewerter</value>
+  </data>
+  <data name="NavComparisons" xml:space="preserve">
+    <value>Vergleiche</value>
+  </data>
+  <data name="NavResults" xml:space="preserve">
+    <value>Ergebnisse</value>
+  </data>
+  <data name="NavSensitivity" xml:space="preserve">
+    <value>Sensitivität</value>
+  </data>
+  <data name="ActionNew" xml:space="preserve">
+    <value>Neu</value>
+  </data>
+  <data name="ActionOpen" xml:space="preserve">
+    <value>Öffnen</value>
+  </data>
+  <data name="ActionSave" xml:space="preserve">
+    <value>Speichern</value>
+  </data>
+  <data name="ActionSaveAs" xml:space="preserve">
+    <value>Speichern unter</value>
+  </data>
+  <data name="ActionUndo" xml:space="preserve">
+    <value>Rückgängig</value>
+  </data>
+  <data name="ActionRedo" xml:space="preserve">
+    <value>Wiederholen</value>
+  </data>
+  <data name="ActionExport" xml:space="preserve">
+    <value>Exportieren</value>
+  </data>
+  <data name="ActionAdd" xml:space="preserve">
+    <value>Hinzufügen</value>
+  </data>
+  <data name="ActionRemove" xml:space="preserve">
+    <value>Entfernen</value>
+  </data>
+  <data name="ActionReset" xml:space="preserve">
+    <value>Zurücksetzen</value>
+  </data>
+  <data name="ActionImportEvaluator" xml:space="preserve">
+    <value>Bewerter importieren</value>
+  </data>
+  <data name="ActionExportEvaluator" xml:space="preserve">
+    <value>Bewerter exportieren</value>
+  </data>
+  <data name="ActionApply" xml:space="preserve">
+    <value>Anwenden</value>
+  </data>
+  <data name="ActionCancel" xml:space="preserve">
+    <value>Abbrechen</value>
+  </data>
+  <data name="ActionClose" xml:space="preserve">
+    <value>Schließen</value>
+  </data>
+  <data name="ThemeLabel" xml:space="preserve">
+    <value>Design</value>
+  </data>
+  <data name="ThemeSystem" xml:space="preserve">
+    <value>System</value>
+  </data>
+  <data name="ThemeLight" xml:space="preserve">
+    <value>Hell</value>
+  </data>
+  <data name="ThemeDark" xml:space="preserve">
+    <value>Dunkel</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>Sprache</value>
+  </data>
+  <data name="ExportLanguageLabel" xml:space="preserve">
+    <value>Berichtssprache</value>
+  </data>
+  <data name="ModeLabel" xml:space="preserve">
+    <value>Bewertungsmodus</value>
+  </data>
+  <data name="ModeRelative" xml:space="preserve">
+    <value>Relativ (Paarvergleich)</value>
+  </data>
+  <data name="ModeRatings" xml:space="preserve">
+    <value>Ratings (Absolut)</value>
+  </data>
+  <data name="MethodLabel" xml:space="preserve">
+    <value>Priorisierungsmethode</value>
+  </data>
+  <data name="MethodEigenvector" xml:space="preserve">
+    <value>Haupteigenvektor</value>
+  </data>
+  <data name="MethodRgmm" xml:space="preserve">
+    <value>Geometrisches Zeilenmittel (RGMM)</value>
+  </data>
+  <data name="SynthesisLabel" xml:space="preserve">
+    <value>Synthesemodus</value>
+  </data>
+  <data name="SynthesisDistributive" xml:space="preserve">
+    <value>Distributiv</value>
+  </data>
+  <data name="SynthesisIdeal" xml:space="preserve">
+    <value>Ideal</value>
+  </data>
+  <data name="GroupMethodLabel" xml:space="preserve">
+    <value>Gruppenaggregation</value>
+  </data>
+  <data name="GroupMethodAij" xml:space="preserve">
+    <value>AIJ (Einzelurteile)</value>
+  </data>
+  <data name="GroupMethodAipGeometric" xml:space="preserve">
+    <value>AIP (Prioritäten — geometrisch)</value>
+  </data>
+  <data name="GroupMethodAipArithmetic" xml:space="preserve">
+    <value>AIP (Prioritäten — arithmetisch)</value>
+  </data>
+  <data name="ConsistencyThresholdLabel" xml:space="preserve">
+    <value>Konsistenzschwelle (CR)</value>
+  </data>
+  <data name="ProjectTitleLabel" xml:space="preserve">
+    <value>Projekttitel</value>
+  </data>
+  <data name="ProjectDescriptionLabel" xml:space="preserve">
+    <value>Beschreibung</value>
+  </data>
+  <data name="GoalLabel" xml:space="preserve">
+    <value>Entscheidungsziel</value>
+  </data>
+  <data name="CriteriaLabel" xml:space="preserve">
+    <value>Kriterien</value>
+  </data>
+  <data name="SubCriteriaLabel" xml:space="preserve">
+    <value>Unterkriterien</value>
+  </data>
+  <data name="AlternativesLabel" xml:space="preserve">
+    <value>Alternativen</value>
+  </data>
+  <data name="IntensitiesLabel" xml:space="preserve">
+    <value>Bewertungsstufen</value>
+  </data>
+  <data name="AddCriterion" xml:space="preserve">
+    <value>Kriterium hinzufügen</value>
+  </data>
+  <data name="AddSubCriterion" xml:space="preserve">
+    <value>Unterkriterium hinzufügen</value>
+  </data>
+  <data name="AddAlternative" xml:space="preserve">
+    <value>Alternative hinzufügen</value>
+  </data>
+  <data name="AddIntensity" xml:space="preserve">
+    <value>Stufe hinzufügen</value>
+  </data>
+  <data name="EvaluatorsLabel" xml:space="preserve">
+    <value>Bewerter</value>
+  </data>
+  <data name="ActiveEvaluatorLabel" xml:space="preserve">
+    <value>Aktiver Bewerter</value>
+  </data>
+  <data name="EvaluatorNameLabel" xml:space="preserve">
+    <value>Name des Bewerters</value>
+  </data>
+  <data name="EvaluatorRoleLabel" xml:space="preserve">
+    <value>Rolle / Notiz</value>
+  </data>
+  <data name="EvaluatorWeightLabel" xml:space="preserve">
+    <value>Gewicht</value>
+  </data>
+  <data name="GroupConsensusLabel" xml:space="preserve">
+    <value>Gruppenkonsens</value>
+  </data>
+  <data name="AddEvaluator" xml:space="preserve">
+    <value>Bewerter hinzufügen</value>
+  </data>
+  <data name="EvaluatorImportSuccess" xml:space="preserve">
+    <value>Bewerterpaket erfolgreich importiert.</value>
+  </data>
+  <data name="EvaluatorHashMismatch" xml:space="preserve">
+    <value>Das Bewerterpaket stimmt nicht mit der aktuellen Projekthierarchie überein.</value>
+  </data>
+  <data name="ComparisonViewSlider" xml:space="preserve">
+    <value>Schieberegler</value>
+  </data>
+  <data name="ComparisonViewMatrix" xml:space="preserve">
+    <value>Matrix</value>
+  </data>
+  <data name="SaatyScale1" xml:space="preserve">
+    <value>Gleiche Bedeutung</value>
+  </data>
+  <data name="SaatyScale2" xml:space="preserve">
+    <value>Schwache Bedeutung</value>
+  </data>
+  <data name="SaatyScale3" xml:space="preserve">
+    <value>Mäßige Bedeutung</value>
+  </data>
+  <data name="SaatyScale4" xml:space="preserve">
+    <value>Mäßig bis stark</value>
+  </data>
+  <data name="SaatyScale5" xml:space="preserve">
+    <value>Starke Bedeutung</value>
+  </data>
+  <data name="SaatyScale6" xml:space="preserve">
+    <value>Stark bis sehr stark</value>
+  </data>
+  <data name="SaatyScale7" xml:space="preserve">
+    <value>Sehr starke Bedeutung</value>
+  </data>
+  <data name="SaatyScale8" xml:space="preserve">
+    <value>Sehr, sehr stark</value>
+  </data>
+  <data name="SaatyScale9" xml:space="preserve">
+    <value>Extreme Bedeutung</value>
+  </data>
+  <data name="ComparisonPromptFormat" xml:space="preserve">
+    <value>Vergleichen Sie {0} relativ zu {1}</value>
+  </data>
+  <data name="AssignRatingPrompt" xml:space="preserve">
+    <value>Weisen Sie jeder Alternative eine Bewertungsstufe zu</value>
+  </data>
+  <data name="LambdaMaxLabel" xml:space="preserve">
+    <value>Größter Eigenwert (λmax)</value>
+  </data>
+  <data name="ConsistencyIndexLabel" xml:space="preserve">
+    <value>Konsistenzindex (CI)</value>
+  </data>
+  <data name="RandomIndexLabel" xml:space="preserve">
+    <value>Zufallsindex (RI)</value>
+  </data>
+  <data name="ConsistencyRatioLabel" xml:space="preserve">
+    <value>Konsistenzverhältnis (CR)</value>
+  </data>
+  <data name="StatusConsistent" xml:space="preserve">
+    <value>Konsistent</value>
+  </data>
+  <data name="StatusInconsistent" xml:space="preserve">
+    <value>Inkonsistent</value>
+  </data>
+  <data name="InconsistencyAdvisorTitle" xml:space="preserve">
+    <value>Konsistenzratgeber</value>
+  </data>
+  <data name="InconsistencySuggestionFormat" xml:space="preserve">
+    <value>{0} vs {1}: aktuell {2}, ideal {3} (Abweichung {4}x)</value>
+  </data>
+  <data name="WarningMatrixExceedsRiFormat" xml:space="preserve">
+    <value>Matrixordnung {0} überschreitet Saatys RI-Tabelle ({1}); RI wird auf den Höchstwert begrenzt.</value>
+  </data>
+  <data name="RankColumn" xml:space="preserve">
+    <value>Rang</value>
+  </data>
+  <data name="AlternativeColumn" xml:space="preserve">
+    <value>Alternative</value>
+  </data>
+  <data name="GlobalScoreColumn" xml:space="preserve">
+    <value>Gesamtwert</value>
+  </data>
+  <data name="IdealizedScoreColumn" xml:space="preserve">
+    <value>Idealisierter Wert</value>
+  </data>
+  <data name="LocalWeightColumn" xml:space="preserve">
+    <value>Lokales Gewicht</value>
+  </data>
+  <data name="GlobalWeightColumn" xml:space="preserve">
+    <value>Globales Gewicht</value>
+  </data>
+  <data name="CriterionColumn" xml:space="preserve">
+    <value>Kriterium</value>
+  </data>
+  <data name="CriteriaContributionsTitle" xml:space="preserve">
+    <value>Kriterienbeiträge</value>
+  </data>
+  <data name="SensitivityTargetCriterionLabel" xml:space="preserve">
+    <value>Zielkriterium</value>
+  </data>
+  <data name="SensitivityWeightLabel" xml:space="preserve">
+    <value>Kriteriengewicht</value>
+  </data>
+  <data name="SensitivityCrossoversTitle" xml:space="preserve">
+    <value>Rangumkehrpunkte</value>
+  </data>
+  <data name="SensitivityNoCrossovers" xml:space="preserve">
+    <value>Über [0, 1] treten keine Rangumkehrungen auf.</value>
+  </data>
+  <data name="SensitivityCrossoverFormat" xml:space="preserve">
+    <value>{0} und {1} sind gleichauf bei Gewicht {2} (Wert {3})</value>
+  </data>
+  <data name="ExportFormatPdf" xml:space="preserve">
+    <value>PDF-Bericht (.pdf)</value>
+  </data>
+  <data name="ExportFormatJson" xml:space="preserve">
+    <value>JSON-Daten (.json)</value>
+  </data>
+  <data name="ExportFormatCsv" xml:space="preserve">
+    <value>CSV-Tabelle (.csv)</value>
+  </data>
+  <data name="ExportFormatExcel" xml:space="preserve">
+    <value>Excel-Arbeitsmappe (.xlsx)</value>
+  </data>
+  <data name="ExportFormatMarkdown" xml:space="preserve">
+    <value>Markdown-Bericht (.md)</value>
+  </data>
+  <data name="ExportFormatHtml" xml:space="preserve">
+    <value>HTML-Bericht (.html)</value>
+  </data>
+  <data name="ReportGeneratedOnFormat" xml:space="preserve">
+    <value>Erstellt am {0}</value>
+  </data>
+  <data name="ReportSectionSummary" xml:space="preserve">
+    <value>Zusammenfassung</value>
+  </data>
+  <data name="ReportSectionHierarchy" xml:space="preserve">
+    <value>Hierarchie &amp; Gewichte</value>
+  </data>
+  <data name="ReportSectionMatrices" xml:space="preserve">
+    <value>Paarvergleichsmatrizen &amp; Ratings</value>
+  </data>
+  <data name="ReportSectionGroup" xml:space="preserve">
+    <value>Gruppenbewerter &amp; Konsens</value>
+  </data>
+  <data name="ReportSectionSensitivity" xml:space="preserve">
+    <value>Sensitivitätsanalyse</value>
+  </data>
+  <data name="ReportSectionDiagnostics" xml:space="preserve">
+    <value>Konsistenzdiagnose</value>
+  </data>
+  <data name="ReportFooterNotice" xml:space="preserve">
+    <value>Erstellt mit Analytic Hierarchy Process (AHP) — PolyForm Noncommercial License 1.0.0</value>
+  </data>
+  <data name="ValidationNoCriteria" xml:space="preserve">
+    <value>Fügen Sie mindestens ein Kriterium hinzu, um die Hierarchie zu bewerten.</value>
+  </data>
+  <data name="ValidationNoAlternatives" xml:space="preserve">
+    <value>Fügen Sie mindestens eine Alternative hinzu, um Rangfolgen zu berechnen.</value>
+  </data>
+  <data name="ValidationNoEvaluators" xml:space="preserve">
+    <value>Fügen Sie mindestens einen Bewerter hinzu.</value>
+  </data>
+  <data name="ValidationInvalidWeight" xml:space="preserve">
+    <value>Das Bewertergewicht muss eine endliche positive Zahl sein.</value>
+  </data>
+  <data name="ValidationMissingIntensities" xml:space="preserve">
+    <value>Definieren Sie im Ratings-Modus mindestens eine Stufe für jedes Blattkriterium.</value>
+  </data>
+  <data name="UnsavedChangesTitle" xml:space="preserve">
+    <value>Ungespeicherte Änderungen</value>
+  </data>
+  <data name="UnsavedChangesPrompt" xml:space="preserve">
+    <value>Es gibt ungespeicherte Änderungen. Vor dem Fortfahren speichern?</value>
+  </data>
+  <data name="ErrorFileLoadFailed" xml:space="preserve">
+    <value>Die Datei konnte nicht geladen werden.</value>
+  </data>
+  <data name="ErrorFileSaveFailed" xml:space="preserve">
+    <value>Die Datei konnte nicht gespeichert werden.</value>
+  </data>
+  <data name="ErrorExportFailed" xml:space="preserve">
+    <value>Der Bericht konnte nicht exportiert werden.</value>
+  </data>
+</root>

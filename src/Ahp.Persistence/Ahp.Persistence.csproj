@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>Versioned JSON project/evaluator serialization and WASM-ready stream storage abstractions for AHP.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Ahp.Core\Ahp.Core.csproj" />
+  </ItemGroup>
+</Project>

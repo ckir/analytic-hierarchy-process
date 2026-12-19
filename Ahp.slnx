@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Ahp.Core/Ahp.Core.csproj" />
+    <Project Path="src/Ahp.Localization/Ahp.Localization.csproj" />
+    <Project Path="src/Ahp.Persistence/Ahp.Persistence.csproj" />
+    <Project Path="src/Ahp.Export/Ahp.Export.csproj" />
+    <Project Path="src/Ahp.App/Ahp.App.csproj" />
+    <Project Path="src/Ahp.Desktop/Ahp.Desktop.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Ahp.Core.Tests/Ahp.Core.Tests.csproj" />
+    <Project Path="tests/Ahp.Localization.Tests/Ahp.Localization.Tests.csproj" />
+    <Project Path="tests/Ahp.Persistence.Tests/Ahp.Persistence.Tests.csproj" />
+    <Project Path="tests/Ahp.Export.Tests/Ahp.Export.Tests.csproj" />
+    <Project Path="tests/Ahp.App.Tests/Ahp.App.Tests.csproj" />
+  </Folder>
+</Solution>

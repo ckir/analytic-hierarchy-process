@@ -1,0 +1,152 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:Ahp.App.ViewModels"
+             x:Class="Ahp.App.Views.HierarchyView"
+             x:DataType="vm:MainViewModel">
+  <ScrollViewer Padding="18">
+    <StackPanel Spacing="14">
+      <!-- Project Metadata & Methods -->
+      <Border Classes="card">
+        <StackPanel Spacing="10">
+          <TextBlock Classes="section-title" Text="{Binding Loc.NavHierarchy}" />
+          <Grid ColumnDefinitions="*,*" RowDefinitions="Auto,Auto" ColumnSpacing="14" RowSpacing="10">
+            <StackPanel Grid.Row="0" Grid.Column="0">
+              <TextBlock Classes="field-label" Text="{Binding Loc.ProjectTitleLabel}" />
+              <TextBox Text="{Binding ProjectTitle}" />
+            </StackPanel>
+            <StackPanel Grid.Row="0" Grid.Column="1">
+              <TextBlock Classes="field-label" Text="{Binding Loc.GoalLabel}" />
+              <TextBox Text="{Binding ProjectGoal}" />
+            </StackPanel>
+            <StackPanel Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="2">
+              <TextBlock Classes="field-label" Text="{Binding Loc.ProjectDescriptionLabel}" />
+              <TextBox Text="{Binding ProjectDescription}" />
+            </StackPanel>
+          </Grid>
+
+          <Grid ColumnDefinitions="*,*,*,*" ColumnSpacing="12" Margin="0,4,0,0">
+            <StackPanel Grid.Column="0">
+              <TextBlock Classes="field-label" Text="{Binding Loc.ModeLabel}" />
+              <ComboBox ItemsSource="{Binding EvaluationModeOptions}"
+                        SelectedItem="{Binding SelectedEvaluationModeOption}"
+                        HorizontalAlignment="Stretch">
+                <ComboBox.ItemTemplate>
+                  <DataTemplate x:DataType="vm:IChoiceOption">
+                    <TextBlock Text="{Binding Label}" />
+                  </DataTemplate>
+                </ComboBox.ItemTemplate>
+              </ComboBox>
+            </StackPanel>
+            <StackPanel Grid.Column="1">
+              <TextBlock Classes="field-label" Text="{Binding Loc.MethodLabel}" />
+              <ComboBox ItemsSource="{Binding PrioritizationMethodOptions}"
+                        SelectedItem="{Binding SelectedPrioritizationMethodOption}"
+                        HorizontalAlignment="Stretch">
+                <ComboBox.ItemTemplate>
+                  <DataTemplate x:DataType="vm:IChoiceOption">
+                    <TextBlock Text="{Binding Label}" />
+                  </DataTemplate>
+                </ComboBox.ItemTemplate>
+              </ComboBox>
+            </StackPanel>
+            <StackPanel Grid.Column="2">
+              <TextBlock Classes="field-label" Text="{Binding Loc.SynthesisLabel}" />
+              <ComboBox ItemsSource="{Binding SynthesisModeOptions}"
+                        SelectedItem="{Binding SelectedSynthesisModeOption}"
+                        HorizontalAlignment="Stretch">
+                <ComboBox.ItemTemplate>
+                  <DataTemplate x:DataType="vm:IChoiceOption">
+                    <TextBlock Text="{Binding Label}" />
+                  </DataTemplate>
+                </ComboBox.ItemTemplate>
+              </ComboBox>
+            </StackPanel>
+            <StackPanel Grid.Column="3">
+              <TextBlock Classes="field-label" Text="{Binding Loc.ConsistencyThresholdLabel}" />
+              <NumericUpDown Value="{Binding ConsistencyThreshold}"
+                             Minimum="0.01" Maximum="1.0" Increment="0.01" FormatString="F2" />
+            </StackPanel>
+          </Grid>
+        </StackPanel>
+      </Border>
+
+      <!-- Criteria & Alternatives -->
+      <Grid ColumnDefinitions="1.3*,*" ColumnSpacing="14">
+        <!-- Criteria Tree -->
+        <Border Grid.Column="0" Classes="card">
+          <StackPanel Spacing="10">
+            <TextBlock Classes="section-title" Text="{Binding Loc.CriteriaLabel}" />
+            <ListBox ItemsSource="{Binding CriteriaRows}"
+                     SelectedItem="{Binding SelectedCriterion}"
+                     MinHeight="200"
+                     MaxHeight="320">
+              <ListBox.ItemTemplate>
+                <DataTemplate x:DataType="vm:CriterionRowViewModel">
+                  <Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="10" Margin="{Binding IndentMargin}">
+                    <TextBlock Grid.Column="0" Text="{Binding Name}" VerticalAlignment="Center" />
+                    <TextBlock Grid.Column="1" Text="{Binding LocalWeightText}" Opacity="0.7" FontSize="12" VerticalAlignment="Center" />
+                    <TextBlock Grid.Column="2" Text="{Binding GlobalWeightText}" FontWeight="SemiBold" FontSize="12" VerticalAlignment="Center" />
+                  </Grid>
+                </DataTemplate>
+              </ListBox.ItemTemplate>
+            </ListBox>
+
+            <TextBox Text="{Binding CriterionNameInput}" PlaceholderText="{Binding Loc.CriterionColumn}" />
+            <WrapPanel Orientation="Horizontal" ItemSpacing="6" LineSpacing="6">
+              <Button Content="{Binding Loc.AddCriterion}" Command="{Binding AddCriterionCommand}" />
+              <Button Content="{Binding Loc.AddSubCriterion}" Command="{Binding AddSubCriterionCommand}" />
+              <Button Content="{Binding Loc.ActionApply}" Command="{Binding RenameSelectedCriterionCommand}" />
+              <Button Content="{Binding Loc.ActionRemove}" Command="{Binding RemoveSelectedCriterionCommand}" />
+            </WrapPanel>
+          </StackPanel>
+        </Border>
+
+        <!-- Alternatives & Rating Intensities -->
+        <StackPanel Grid.Column="1" Spacing="14">
+          <Border Classes="card">
+            <StackPanel Spacing="10">
+              <TextBlock Classes="section-title" Text="{Binding Loc.AlternativesLabel}" />
+              <ListBox ItemsSource="{Binding AlternativeRows}"
+                       SelectedItem="{Binding SelectedAlternative}"
+                       MinHeight="160"
+                       MaxHeight="240">
+                <ListBox.ItemTemplate>
+                  <DataTemplate x:DataType="vm:AlternativeRowViewModel">
+                    <TextBlock Text="{Binding Name}" />
+                  </DataTemplate>
+                </ListBox.ItemTemplate>
+              </ListBox>
+              <TextBox Text="{Binding AlternativeNameInput}" PlaceholderText="{Binding Loc.AlternativeColumn}" />
+              <WrapPanel Orientation="Horizontal" ItemSpacing="6" LineSpacing="6">
+                <Button Content="{Binding Loc.AddAlternative}" Command="{Binding AddAlternativeCommand}" />
+                <Button Content="{Binding Loc.ActionApply}" Command="{Binding RenameSelectedAlternativeCommand}" />
+                <Button Content="{Binding Loc.ActionRemove}" Command="{Binding RemoveSelectedAlternativeCommand}" />
+              </WrapPanel>
+            </StackPanel>
+          </Border>
+
+          <!-- Rating Intensities (Ratings mode only) -->
+          <Border Classes="card" IsVisible="{Binding CanShowIntensitiesEditor}">
+            <StackPanel Spacing="8">
+              <TextBlock Classes="section-title" Text="{Binding Loc.IntensitiesLabel}" />
+              <ListBox ItemsSource="{Binding IntensityRows}"
+                       SelectedItem="{Binding SelectedIntensity}"
+                       MaxHeight="150">
+                <ListBox.ItemTemplate>
+                  <DataTemplate x:DataType="vm:IntensityRowViewModel">
+                    <TextBlock Text="{Binding Name}" />
+                  </DataTemplate>
+                </ListBox.ItemTemplate>
+              </ListBox>
+              <Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="6">
+                <TextBox Grid.Column="0" Text="{Binding IntensityNameInput}" PlaceholderText="{Binding Loc.IntensitiesLabel}" />
+                <Button Grid.Column="1" Content="{Binding Loc.AddIntensity}" Command="{Binding AddIntensityCommand}" />
+                <Button Grid.Column="2" Content="{Binding Loc.ActionRemove}" Command="{Binding RemoveSelectedIntensityCommand}" />
+              </Grid>
+            </StackPanel>
+          </Border>
+        </StackPanel>
+      </Grid>
+    </StackPanel>
+  </ScrollViewer>
+</UserControl>

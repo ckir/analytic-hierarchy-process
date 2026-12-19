@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>Multilingual AHP report export pipeline supporting PDF, JSON, CSV, Excel (.xlsx), Markdown, and HTML.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Ahp.Core\Ahp.Core.csproj" />
+    <ProjectReference Include="..\Ahp.Localization\Ahp.Localization.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="SkiaSharp" />
+    <PackageReference Include="SkiaSharp.HarfBuzz" />
+    <PackageReference Include="ClosedXML" />
+  </ItemGroup>
+</Project>

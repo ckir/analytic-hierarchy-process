@@ -1,0 +1,12 @@
+- name: Home
+  href: index.md
+- name: Guides
+  href: guides/toc.yml
+- name: Architecture
+  href: architecture/overview.md
+- name: Math Reference
+  href: math/saaty-ahp-reference.md
+- name: Design
+  href: design/toc.yml
+- name: API Reference
+  href: api/

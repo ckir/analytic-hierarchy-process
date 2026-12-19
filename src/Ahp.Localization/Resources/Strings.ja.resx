@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle" xml:space="preserve">
+    <value>階層分析法 (AHP)</value>
+  </data>
+  <data name="AppSubtitle" xml:space="preserve">
+    <value>多基準意思決定ワークベンチ</value>
+  </data>
+  <data name="NavHierarchy" xml:space="preserve">
+    <value>階層構造</value>
+  </data>
+  <data name="NavEvaluators" xml:space="preserve">
+    <value>評価者</value>
+  </data>
+  <data name="NavComparisons" xml:space="preserve">
+    <value>一対比較</value>
+  </data>
+  <data name="NavResults" xml:space="preserve">
+    <value>結果</value>
+  </data>
+  <data name="NavSensitivity" xml:space="preserve">
+    <value>感度分析</value>
+  </data>
+  <data name="ActionNew" xml:space="preserve">
+    <value>新規</value>
+  </data>
+  <data name="ActionOpen" xml:space="preserve">
+    <value>開く</value>
+  </data>
+  <data name="ActionSave" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="ActionSaveAs" xml:space="preserve">
+    <value>名前を付けて保存</value>
+  </data>
+  <data name="ActionUndo" xml:space="preserve">
+    <value>元に戻す</value>
+  </data>
+  <data name="ActionRedo" xml:space="preserve">
+    <value>やり直し</value>
+  </data>
+  <data name="ActionExport" xml:space="preserve">
+    <value>エクスポート</value>
+  </data>
+  <data name="ActionAdd" xml:space="preserve">
+    <value>追加</value>
+  </data>
+  <data name="ActionRemove" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="ActionReset" xml:space="preserve">
+    <value>リセット</value>
+  </data>
+  <data name="ActionImportEvaluator" xml:space="preserve">
+    <value>評価者をインポート</value>
+  </data>
+  <data name="ActionExportEvaluator" xml:space="preserve">
+    <value>評価者をエクスポート</value>
+  </data>
+  <data name="ActionApply" xml:space="preserve">
+    <value>適用</value>
+  </data>
+  <data name="ActionCancel" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="ActionClose" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
+  <data name="ThemeLabel" xml:space="preserve">
+    <value>テーマ</value>
+  </data>
+  <data name="ThemeSystem" xml:space="preserve">
+    <value>システム</value>
+  </data>
+  <data name="ThemeLight" xml:space="preserve">
+    <value>ライト</value>
+  </data>
+  <data name="ThemeDark" xml:space="preserve">
+    <value>ダーク</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>言語</value>
+  </data>
+  <data name="ExportLanguageLabel" xml:space="preserve">
+    <value>レポート言語</value>
+  </data>
+  <data name="ModeLabel" xml:space="preserve">
+    <value>評価モード</value>
+  </data>
+  <data name="ModeRelative" xml:space="preserve">
+    <value>相対評価（一対比較）</value>
+  </data>
+  <data name="ModeRatings" xml:space="preserve">
+    <value>絶対評価（レーティング）</value>
+  </data>
+  <data name="MethodLabel" xml:space="preserve">
+    <value>重要度算出法</value>
+  </data>
+  <data name="MethodEigenvector" xml:space="preserve">
+    <value>主固有ベクトル法</value>
+  </data>
+  <data name="MethodRgmm" xml:space="preserve">
+    <value>行幾何平均法 (RGMM)</value>
+  </data>
+  <data name="SynthesisLabel" xml:space="preserve">
+    <value>総合化モード</value>
+  </data>
+  <data name="SynthesisDistributive" xml:space="preserve">
+    <value>配分型</value>
+  </data>
+  <data name="SynthesisIdeal" xml:space="preserve">
+    <value>理想型</value>
+  </data>
+  <data name="GroupMethodLabel" xml:space="preserve">
+    <value>グループ統合</value>
+  </data>
+  <data name="GroupMethodAij" xml:space="preserve">
+    <value>AIJ（個別判断の統合）</value>
+  </data>
+  <data name="GroupMethodAipGeometric" xml:space="preserve">
+    <value>AIP（重要度の幾何平均）</value>
+  </data>
+  <data name="GroupMethodAipArithmetic" xml:space="preserve">
+    <value>AIP（重要度の算術平均）</value>
+  </data>
+  <data name="ConsistencyThresholdLabel" xml:space="preserve">
+    <value>整合度しきい値 (CR)</value>
+  </data>
+  <data name="ProjectTitleLabel" xml:space="preserve">
+    <value>プロジェクト名</value>
+  </data>
+  <data name="ProjectDescriptionLabel" xml:space="preserve">
+    <value>説明</value>
+  </data>
+  <data name="GoalLabel" xml:space="preserve">
+    <value>意思決定目標</value>
+  </data>
+  <data name="CriteriaLabel" xml:space="preserve">
+    <value>評価基準</value>
+  </data>
+  <data name="SubCriteriaLabel" xml:space="preserve">
+    <value>サブ基準</value>
+  </data>
+  <data name="AlternativesLabel" xml:space="preserve">
+    <value>代替案</value>
+  </data>
+  <data name="IntensitiesLabel" xml:space="preserve">
+    <value>評価レベル</value>
+  </data>
+  <data name="AddCriterion" xml:space="preserve">
+    <value>基準を追加</value>
+  </data>
+  <data name="AddSubCriterion" xml:space="preserve">
+    <value>サブ基準を追加</value>
+  </data>
+  <data name="AddAlternative" xml:space="preserve">
+    <value>代替案を追加</value>
+  </data>
+  <data name="AddIntensity" xml:space="preserve">
+    <value>レベルを追加</value>
+  </data>
+  <data name="EvaluatorsLabel" xml:space="preserve">
+    <value>評価者</value>
+  </data>
+  <data name="ActiveEvaluatorLabel" xml:space="preserve">
+    <value>現在の評価者</value>
+  </data>
+  <data name="EvaluatorNameLabel" xml:space="preserve">
+    <value>評価者名</value>
+  </data>
+  <data name="EvaluatorRoleLabel" xml:space="preserve">
+    <value>役割 / メモ</value>
+  </data>
+  <data name="EvaluatorWeightLabel" xml:space="preserve">
+    <value>重み</value>
+  </data>
+  <data name="GroupConsensusLabel" xml:space="preserve">
+    <value>グループ合意度</value>
+  </data>
+  <data name="AddEvaluator" xml:space="preserve">
+    <value>評価者を追加</value>
+  </data>
+  <data name="EvaluatorImportSuccess" xml:space="preserve">
+    <value>評価者パッケージをインポートしました。</value>
+  </data>
+  <data name="EvaluatorHashMismatch" xml:space="preserve">
+    <value>評価者パッケージは現在のプロジェクト階層構造と一致しません。</value>
+  </data>
+  <data name="ComparisonViewSlider" xml:space="preserve">
+    <value>スライダー表示</value>
+  </data>
+  <data name="ComparisonViewMatrix" xml:space="preserve">
+    <value>行列表示</value>
+  </data>
+  <data name="SaatyScale1" xml:space="preserve">
+    <value>同じくらい重要</value>
+  </data>
+  <data name="SaatyScale2" xml:space="preserve">
+    <value>やや重要</value>
+  </data>
+  <data name="SaatyScale3" xml:space="preserve">
+    <value>かなり重要</value>
+  </data>
+  <data name="SaatyScale4" xml:space="preserve">
+    <value>かなり〜非常に重要</value>
+  </data>
+  <data name="SaatyScale5" xml:space="preserve">
+    <value>非常に重要</value>
+  </data>
+  <data name="SaatyScale6" xml:space="preserve">
+    <value>非常に〜極めて重要</value>
+  </data>
+  <data name="SaatyScale7" xml:space="preserve">
+    <value>極めて重要</value>
+  </data>
+  <data name="SaatyScale8" xml:space="preserve">
+    <value>極めて〜絶対に重要</value>
+  </data>
+  <data name="SaatyScale9" xml:space="preserve">
+    <value>絶対に重要</value>
+  </data>
+  <data name="ComparisonPromptFormat" xml:space="preserve">
+    <value>{1}に対する{0}の重要度を比較</value>
+  </data>
+  <data name="AssignRatingPrompt" xml:space="preserve">
+    <value>各代替案に評価レベルを割り当ててください</value>
+  </data>
+  <data name="LambdaMaxLabel" xml:space="preserve">
+    <value>最大固有値 (λmax)</value>
+  </data>
+  <data name="ConsistencyIndexLabel" xml:space="preserve">
+    <value>整合度指数 (CI)</value>
+  </data>
+  <data name="RandomIndexLabel" xml:space="preserve">
+    <value>ランダム指数 (RI)</value>
+  </data>
+  <data name="ConsistencyRatioLabel" xml:space="preserve">
+    <value>整合比 (CR)</value>
+  </data>
+  <data name="StatusConsistent" xml:space="preserve">
+    <value>整合</value>
+  </data>
+  <data name="StatusInconsistent" xml:space="preserve">
+    <value>不整合</value>
+  </data>
+  <data name="InconsistencyAdvisorTitle" xml:space="preserve">
+    <value>不整合アドバイザー</value>
+  </data>
+  <data name="InconsistencySuggestionFormat" xml:space="preserve">
+    <value>{0} 対 {1}: 現在 {2}、理想 {3}（乖離 {4}x）</value>
+  </data>
+  <data name="WarningMatrixExceedsRiFormat" xml:space="preserve">
+    <value>行列次数 {0} は Saaty の RI 表の上限 ({1}) を超えています。最大値を使用します。</value>
+  </data>
+  <data name="RankColumn" xml:space="preserve">
+    <value>順位</value>
+  </data>
+  <data name="AlternativeColumn" xml:space="preserve">
+    <value>代替案</value>
+  </data>
+  <data name="GlobalScoreColumn" xml:space="preserve">
+    <value>総合スコア</value>
+  </data>
+  <data name="IdealizedScoreColumn" xml:space="preserve">
+    <value>理想化スコア</value>
+  </data>
+  <data name="LocalWeightColumn" xml:space="preserve">
+    <value>局所重み</value>
+  </data>
+  <data name="GlobalWeightColumn" xml:space="preserve">
+    <value>大域重み</value>
+  </data>
+  <data name="CriterionColumn" xml:space="preserve">
+    <value>評価基準</value>
+  </data>
+  <data name="CriteriaContributionsTitle" xml:space="preserve">
+    <value>基準別寄与度</value>
+  </data>
+  <data name="SensitivityTargetCriterionLabel" xml:space="preserve">
+    <value>対象基準</value>
+  </data>
+  <data name="SensitivityWeightLabel" xml:space="preserve">
+    <value>基準重み</value>
+  </data>
+  <data name="SensitivityCrossoversTitle" xml:space="preserve">
+    <value>順位逆転点</value>
+  </data>
+  <data name="SensitivityNoCrossovers" xml:space="preserve">
+    <value>[0, 1] の範囲で順位逆転はありません。</value>
+  </data>
+  <data name="SensitivityCrossoverFormat" xml:space="preserve">
+    <value>{0} と {1} は重み {2} で同点（スコア {3}）</value>
+  </data>
+  <data name="ExportFormatPdf" xml:space="preserve">
+    <value>PDF レポート (.pdf)</value>
+  </data>
+  <data name="ExportFormatJson" xml:space="preserve">
+    <value>JSON データ (.json)</value>
+  </data>
+  <data name="ExportFormatCsv" xml:space="preserve">
+    <value>CSV テーブル (.csv)</value>
+  </data>
+  <data name="ExportFormatExcel" xml:space="preserve">
+    <value>Excel ブック (.xlsx)</value>
+  </data>
+  <data name="ExportFormatMarkdown" xml:space="preserve">
+    <value>Markdown レポート (.md)</value>
+  </data>
+  <data name="ExportFormatHtml" xml:space="preserve">
+    <value>HTML レポート (.html)</value>
+  </data>
+  <data name="ReportGeneratedOnFormat" xml:space="preserve">
+    <value>生成日時: {0}</value>
+  </data>
+  <data name="ReportSectionSummary" xml:space="preserve">
+    <value>エグゼクティブサマリー</value>
+  </data>
+  <data name="ReportSectionHierarchy" xml:space="preserve">
+    <value>階層と重み</value>
+  </data>
+  <data name="ReportSectionMatrices" xml:space="preserve">
+    <value>一対比較行列と評価</value>
+  </data>
+  <data name="ReportSectionGroup" xml:space="preserve">
+    <value>グループ評価者と合意度</value>
+  </data>
+  <data name="ReportSectionSensitivity" xml:space="preserve">
+    <value>感度分析</value>
+  </data>
+  <data name="ReportSectionDiagnostics" xml:space="preserve">
+    <value>整合性診断</value>
+  </data>
+  <data name="ReportFooterNotice" xml:space="preserve">
+    <value>Analytic Hierarchy Process (AHP) により生成 — PolyForm Noncommercial License 1.0.0</value>
+  </data>
+  <data name="ValidationNoCriteria" xml:space="preserve">
+    <value>階層を評価するには少なくとも1つの評価基準を追加してください。</value>
+  </data>
+  <data name="ValidationNoAlternatives" xml:space="preserve">
+    <value>順位を計算するには少なくとも1つの代替案を追加してください。</value>
+  </data>
+  <data name="ValidationNoEvaluators" xml:space="preserve">
+    <value>少なくとも1人の評価者を追加してください。</value>
+  </data>
+  <data name="ValidationInvalidWeight" xml:space="preserve">
+    <value>評価者の重みは有限の正の数である必要があります。</value>
+  </data>
+  <data name="ValidationMissingIntensities" xml:space="preserve">
+    <value>絶対評価モードでは各末端基準に少なくとも1つの評価レベルを定義してください。</value>
+  </data>
+  <data name="UnsavedChangesTitle" xml:space="preserve">
+    <value>未保存の変更</value>
+  </data>
+  <data name="UnsavedChangesPrompt" xml:space="preserve">
+    <value>未保存の変更があります。続行前に保存しますか？</value>
+  </data>
+  <data name="ErrorFileLoadFailed" xml:space="preserve">
+    <value>ファイルの読み込みに失敗しました。</value>
+  </data>
+  <data name="ErrorFileSaveFailed" xml:space="preserve">
+    <value>ファイルの保存に失敗しました。</value>
+  </data>
+  <data name="ErrorExportFailed" xml:space="preserve">
+    <value>レポートのエクスポートに失敗しました。</value>
+  </data>
+</root>

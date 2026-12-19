@@ -1,0 +1,62 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:Ahp.App.ViewModels"
+             xmlns:controls="clr-namespace:Ahp.App.Controls"
+             x:Class="Ahp.App.Views.SensitivityView"
+             x:DataType="vm:MainViewModel">
+  <ScrollViewer Padding="18">
+    <StackPanel Spacing="14">
+      <!-- Target Criterion & Live Weight Slider -->
+      <Border Classes="card">
+        <Grid ColumnDefinitions="260,*,Auto" ColumnSpacing="18">
+          <StackPanel Grid.Column="0">
+            <TextBlock Classes="field-label" Text="{Binding Loc.SensitivityTargetCriterionLabel}" />
+            <ComboBox ItemsSource="{Binding SensitivityCriterionOptions}"
+                      SelectedItem="{Binding SelectedSensitivityCriterion}"
+                      HorizontalAlignment="Stretch">
+              <ComboBox.ItemTemplate>
+                <DataTemplate x:DataType="vm:CriterionRowViewModel">
+                  <TextBlock Text="{Binding Name}" />
+                </DataTemplate>
+              </ComboBox.ItemTemplate>
+            </ComboBox>
+          </StackPanel>
+
+          <StackPanel Grid.Column="1" VerticalAlignment="Center">
+            <Grid ColumnDefinitions="*,Auto">
+              <TextBlock Grid.Column="0" Classes="field-label" Text="{Binding Loc.SensitivityWeightLabel}" />
+              <TextBlock Grid.Column="1" Text="{Binding SensitivitySliderWeightText}" FontWeight="Bold" />
+            </Grid>
+            <Slider Minimum="0.0" Maximum="1.0" TickFrequency="0.01"
+                    Value="{Binding SensitivitySliderWeight}" />
+          </StackPanel>
+
+          <StackPanel Grid.Column="2" VerticalAlignment="Center">
+            <TextBlock Classes="field-label" Text="{Binding Loc.LocalWeightColumn}" />
+            <TextBlock Text="{Binding SensitivityBaselineWeightText}" FontSize="15" FontWeight="SemiBold" />
+          </StackPanel>
+        </Grid>
+      </Border>
+
+      <!-- Live Interactive Sensitivity Chart -->
+      <Border Classes="card">
+        <controls:SkiaChartControl x:Name="SensitivityChart" Height="360" />
+      </Border>
+
+      <!-- Rank-Reversal Crossovers -->
+      <Border Classes="card">
+        <StackPanel Spacing="8">
+          <TextBlock Classes="section-title" Text="{Binding Loc.SensitivityCrossoversTitle}" />
+          <TextBlock Text="{Binding Loc.SensitivityNoCrossovers}" IsVisible="{Binding HasNoSensitivityCrossovers}" Opacity="0.7" />
+          <ItemsControl ItemsSource="{Binding SensitivityCrossovers}">
+            <ItemsControl.ItemTemplate>
+              <DataTemplate x:DataType="vm:SensitivityCrossoverItemViewModel">
+                <TextBlock Text="{Binding Summary}" Margin="0,3" />
+              </DataTemplate>
+            </ItemsControl.ItemTemplate>
+          </ItemsControl>
+        </StackPanel>
+      </Border>
+    </StackPanel>
+  </ScrollViewer>
+</UserControl>

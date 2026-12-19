@@ -1,0 +1,182 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:Ahp.App.ViewModels"
+             x:Class="Ahp.App.Views.ComparisonsView"
+             x:DataType="vm:MainViewModel">
+  <ScrollViewer Padding="18">
+    <StackPanel Spacing="14">
+      <!-- Target Selector & View Mode Controls -->
+      <Border Classes="card">
+        <Grid ColumnDefinitions="*,Auto,Auto,Auto" ColumnSpacing="10">
+          <StackPanel Grid.Column="0">
+            <TextBlock Classes="field-label" Text="{Binding Loc.NavComparisons}" />
+            <ComboBox ItemsSource="{Binding MatrixTargetOptions}"
+                      SelectedItem="{Binding SelectedMatrixTarget}"
+                      HorizontalAlignment="Stretch">
+              <ComboBox.ItemTemplate>
+                <DataTemplate x:DataType="vm:MatrixTargetOption">
+                  <TextBlock Text="{Binding Label}" />
+                </DataTemplate>
+              </ComboBox.ItemTemplate>
+            </ComboBox>
+          </StackPanel>
+          <Button Grid.Column="1" VerticalAlignment="Bottom"
+                  Content="{Binding Loc.ComparisonViewSlider}"
+                  Command="{Binding SetComparisonViewCommand}"
+                  CommandParameter="True" />
+          <Button Grid.Column="2" VerticalAlignment="Bottom"
+                  Content="{Binding Loc.ComparisonViewMatrix}"
+                  Command="{Binding SetComparisonViewCommand}"
+                  CommandParameter="False" />
+          <Button Grid.Column="3" VerticalAlignment="Bottom"
+                  Content="{Binding Loc.ActionReset}"
+                  Command="{Binding ResetCurrentMatrixCommand}" />
+        </Grid>
+      </Border>
+
+      <!-- Live Consistency Diagnostics -->
+      <Border Classes="card">
+        <StackPanel Spacing="8">
+          <Grid ColumnDefinitions="*,*,*,*,Auto" ColumnSpacing="12">
+            <StackPanel Grid.Column="0">
+              <TextBlock Classes="field-label" Text="{Binding Loc.LambdaMaxLabel}" />
+              <TextBlock Text="{Binding ActiveMatrixLambdaMaxText}" FontSize="15" FontWeight="SemiBold" />
+            </StackPanel>
+            <StackPanel Grid.Column="1">
+              <TextBlock Classes="field-label" Text="{Binding Loc.ConsistencyIndexLabel}" />
+              <TextBlock Text="{Binding ActiveMatrixCiText}" FontSize="15" FontWeight="SemiBold" />
+            </StackPanel>
+            <StackPanel Grid.Column="2">
+              <TextBlock Classes="field-label" Text="{Binding Loc.RandomIndexLabel}" />
+              <TextBlock Text="{Binding ActiveMatrixRiText}" FontSize="15" FontWeight="SemiBold" />
+            </StackPanel>
+            <StackPanel Grid.Column="3">
+              <TextBlock Classes="field-label" Text="{Binding Loc.ConsistencyRatioLabel}" />
+              <TextBlock Text="{Binding ActiveMatrixCrText}" FontSize="15" FontWeight="Bold" />
+            </StackPanel>
+            <Panel Grid.Column="4" VerticalAlignment="Center">
+              <Border Classes="badge-ok" IsVisible="{Binding IsActiveMatrixConsistent}">
+                <TextBlock Text="{Binding ActiveMatrixStatusText}" Foreground="White" FontWeight="SemiBold" FontSize="12" />
+              </Border>
+              <Border Classes="badge-warn" IsVisible="{Binding !IsActiveMatrixConsistent}">
+                <TextBlock Text="{Binding ActiveMatrixStatusText}" Foreground="White" FontWeight="SemiBold" FontSize="12" />
+              </Border>
+            </Panel>
+          </Grid>
+
+          <Expander Header="{Binding Loc.InconsistencyAdvisorTitle}" IsVisible="{Binding HasInconsistencySuggestions}" HorizontalAlignment="Stretch">
+            <ItemsControl ItemsSource="{Binding InconsistencyItems}">
+              <ItemsControl.ItemTemplate>
+                <DataTemplate x:DataType="vm:InconsistencyItemViewModel">
+                  <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10" Margin="0,4">
+                    <TextBlock Grid.Column="0" Text="{Binding Description}" TextWrapping="Wrap" VerticalAlignment="Center" />
+                    <Button Grid.Column="1"
+                            Content="{Binding $parent[UserControl].((vm:MainViewModel)DataContext).Loc.ActionApply}"
+                            Command="{Binding $parent[UserControl].((vm:MainViewModel)DataContext).ApplyInconsistencySuggestionCommand}"
+                            CommandParameter="{Binding}" />
+                  </Grid>
+                </DataTemplate>
+              </ItemsControl.ItemTemplate>
+            </ItemsControl>
+          </Expander>
+        </StackPanel>
+      </Border>
+
+      <!-- Slider View -->
+      <Border Classes="card" IsVisible="{Binding IsSliderViewActive}">
+        <ItemsControl ItemsSource="{Binding SliderRows}">
+          <ItemsControl.ItemTemplate>
+            <DataTemplate x:DataType="vm:PairwiseSliderRowViewModel">
+              <Border Padding="8,10" BorderBrush="{DynamicResource SystemControlForegroundBaseLowBrush}" BorderThickness="0,0,0,1">
+                <StackPanel Spacing="6">
+                  <Grid ColumnDefinitions="*,Auto,*">
+                    <TextBlock Grid.Column="0" Text="{Binding LeftName}" FontWeight="SemiBold" />
+                    <TextBlock Grid.Column="1" Text="{Binding RatioText}" FontWeight="Bold" Margin="12,0" />
+                    <TextBlock Grid.Column="2" Text="{Binding RightName}" FontWeight="SemiBold" HorizontalAlignment="Right" />
+                  </Grid>
+                  <Slider Minimum="-8" Maximum="8" TickFrequency="1" IsSnapToTickEnabled="True"
+                          Value="{Binding SliderPosition}" />
+                  <TextBlock Text="{Binding VerbalScaleText}" FontSize="12" Opacity="0.75" HorizontalAlignment="Center" />
+                </StackPanel>
+              </Border>
+            </DataTemplate>
+          </ItemsControl.ItemTemplate>
+        </ItemsControl>
+      </Border>
+
+      <!-- Matrix Grid View -->
+      <Border Classes="card" IsVisible="{Binding IsMatrixViewActive}">
+        <ScrollViewer HorizontalScrollBarVisibility="Auto">
+          <StackPanel Spacing="6">
+            <StackPanel Orientation="Horizontal" Spacing="6">
+              <TextBlock Width="140" />
+              <ItemsControl ItemsSource="{Binding MatrixColumnHeaders}">
+                <ItemsControl.ItemsPanel>
+                  <ItemsPanelTemplate>
+                    <StackPanel Orientation="Horizontal" Spacing="6" />
+                  </ItemsPanelTemplate>
+                </ItemsControl.ItemsPanel>
+                <ItemsControl.ItemTemplate>
+                  <DataTemplate x:DataType="x:String">
+                    <TextBlock Width="78" Text="{Binding}" FontWeight="SemiBold" TextAlignment="Center" TextTrimming="CharacterEllipsis" />
+                  </DataTemplate>
+                </ItemsControl.ItemTemplate>
+              </ItemsControl>
+              <TextBlock Width="78" Text="{Binding Loc.LocalWeightColumn}" FontWeight="SemiBold" TextAlignment="Right" />
+            </StackPanel>
+
+            <ItemsControl ItemsSource="{Binding MatrixGridRows}">
+              <ItemsControl.ItemTemplate>
+                <DataTemplate x:DataType="vm:MatrixGridRowViewModel">
+                  <StackPanel Orientation="Horizontal" Spacing="6" Margin="0,2">
+                    <TextBlock Width="140" Text="{Binding Header}" FontWeight="SemiBold" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" />
+                    <ItemsControl ItemsSource="{Binding Cells}">
+                      <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate>
+                          <StackPanel Orientation="Horizontal" Spacing="6" />
+                        </ItemsPanelTemplate>
+                      </ItemsControl.ItemsPanel>
+                      <ItemsControl.ItemTemplate>
+                        <DataTemplate x:DataType="vm:MatrixCellViewModel">
+                          <TextBox Width="78" Text="{Binding Text}" IsReadOnly="{Binding IsReadOnly}"
+                                   TextAlignment="Center" LostFocus="OnMatrixCellLostFocus" />
+                        </DataTemplate>
+                      </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                    <TextBlock Width="78" Text="{Binding WeightText}" FontWeight="SemiBold" TextAlignment="Right" VerticalAlignment="Center" />
+                  </StackPanel>
+                </DataTemplate>
+              </ItemsControl.ItemTemplate>
+            </ItemsControl>
+          </StackPanel>
+        </ScrollViewer>
+      </Border>
+
+      <!-- Alternative Ratings Assignment (Ratings mode only) -->
+      <Border Classes="card" IsVisible="{Binding ShowRatingAssignments}">
+        <StackPanel Spacing="10">
+          <TextBlock Classes="section-title" Text="{Binding Loc.AssignRatingPrompt}" />
+          <ItemsControl ItemsSource="{Binding RatingAssignmentRows}">
+            <ItemsControl.ItemTemplate>
+              <DataTemplate x:DataType="vm:AlternativeRatingRowViewModel">
+                <Grid ColumnDefinitions="*,220" ColumnSpacing="12" Margin="0,4">
+                  <TextBlock Grid.Column="0" Text="{Binding AlternativeName}" VerticalAlignment="Center" />
+                  <ComboBox Grid.Column="1"
+                            ItemsSource="{Binding AvailableIntensities}"
+                            SelectedItem="{Binding SelectedIntensity}"
+                            HorizontalAlignment="Stretch">
+                    <ComboBox.ItemTemplate>
+                      <DataTemplate x:DataType="vm:IntensityRowViewModel">
+                        <TextBlock Text="{Binding Name}" />
+                      </DataTemplate>
+                    </ComboBox.ItemTemplate>
+                  </ComboBox>
+                </Grid>
+              </DataTemplate>
+            </ItemsControl.ItemTemplate>
+          </ItemsControl>
+        </StackPanel>
+      </Border>
+    </StackPanel>
+  </ScrollViewer>
+</UserControl>

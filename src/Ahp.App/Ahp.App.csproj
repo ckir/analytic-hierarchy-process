@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>Shared Avalonia UI views, MVVM ViewModels, themes, and navigation for the AHP workbench.</Description>
+    <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Ahp.Core\Ahp.Core.csproj" />
+    <ProjectReference Include="..\Ahp.Localization\Ahp.Localization.csproj" />
+    <ProjectReference Include="..\Ahp.Persistence\Ahp.Persistence.csproj" />
+    <ProjectReference Include="..\Ahp.Export\Ahp.Export.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Avalonia" />
+    <PackageReference Include="Avalonia.Themes.Fluent" />
+    <PackageReference Include="Avalonia.Fonts.Inter" />
+    <PackageReference Include="CommunityToolkit.Mvvm" />
+  </ItemGroup>
+</Project>

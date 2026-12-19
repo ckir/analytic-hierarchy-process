@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>Pure .NET 11 Analytic Hierarchy Process (Thomas Saaty) domain models, math engine, group aggregation, and sensitivity analysis.</Description>
+  </PropertyGroup>
+</Project>

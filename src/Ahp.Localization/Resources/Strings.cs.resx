@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle" xml:space="preserve">
+    <value>Analytický hierarchický proces (AHP)</value>
+  </data>
+  <data name="AppSubtitle" xml:space="preserve">
+    <value>Vícekriteriální rozhodovací nástroj</value>
+  </data>
+  <data name="NavHierarchy" xml:space="preserve">
+    <value>Hierarchie</value>
+  </data>
+  <data name="NavEvaluators" xml:space="preserve">
+    <value>Hodnotitelé</value>
+  </data>
+  <data name="NavComparisons" xml:space="preserve">
+    <value>Porovnání</value>
+  </data>
+  <data name="NavResults" xml:space="preserve">
+    <value>Výsledky</value>
+  </data>
+  <data name="NavSensitivity" xml:space="preserve">
+    <value>Citlivost</value>
+  </data>
+  <data name="ActionNew" xml:space="preserve">
+    <value>Nový</value>
+  </data>
+  <data name="ActionOpen" xml:space="preserve">
+    <value>Otevřít</value>
+  </data>
+  <data name="ActionSave" xml:space="preserve">
+    <value>Uložit</value>
+  </data>
+  <data name="ActionSaveAs" xml:space="preserve">
+    <value>Uložit jako</value>
+  </data>
+  <data name="ActionUndo" xml:space="preserve">
+    <value>Zpět</value>
+  </data>
+  <data name="ActionRedo" xml:space="preserve">
+    <value>Znovu</value>
+  </data>
+  <data name="ActionExport" xml:space="preserve">
+    <value>Exportovat</value>
+  </data>
+  <data name="ActionAdd" xml:space="preserve">
+    <value>Přidat</value>
+  </data>
+  <data name="ActionRemove" xml:space="preserve">
+    <value>Odebrat</value>
+  </data>
+  <data name="ActionReset" xml:space="preserve">
+    <value>Obnovit</value>
+  </data>
+  <data name="ActionImportEvaluator" xml:space="preserve">
+    <value>Importovat hodnotitele</value>
+  </data>
+  <data name="ActionExportEvaluator" xml:space="preserve">
+    <value>Exportovat hodnotitele</value>
+  </data>
+  <data name="ActionApply" xml:space="preserve">
+    <value>Použít</value>
+  </data>
+  <data name="ActionCancel" xml:space="preserve">
+    <value>Zrušit</value>
+  </data>
+  <data name="ActionClose" xml:space="preserve">
+    <value>Zavřít</value>
+  </data>
+  <data name="ThemeLabel" xml:space="preserve">
+    <value>Motiv</value>
+  </data>
+  <data name="ThemeSystem" xml:space="preserve">
+    <value>Systém</value>
+  </data>
+  <data name="ThemeLight" xml:space="preserve">
+    <value>Světlý</value>
+  </data>
+  <data name="ThemeDark" xml:space="preserve">
+    <value>Tmavý</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>Jazyk</value>
+  </data>
+  <data name="ExportLanguageLabel" xml:space="preserve">
+    <value>Jazyk sestavy</value>
+  </data>
+  <data name="ModeLabel" xml:space="preserve">
+    <value>Režim hodnocení</value>
+  </data>
+  <data name="ModeRelative" xml:space="preserve">
+    <value>Relativní (párové)</value>
+  </data>
+  <data name="ModeRatings" xml:space="preserve">
+    <value>Hodnocení (absolutní)</value>
+  </data>
+  <data name="MethodLabel" xml:space="preserve">
+    <value>Metoda priorit</value>
+  </data>
+  <data name="MethodEigenvector" xml:space="preserve">
+    <value>Hlavní vlastní vektor</value>
+  </data>
+  <data name="MethodRgmm" xml:space="preserve">
+    <value>Řádkový geometrický průměr (RGMM)</value>
+  </data>
+  <data name="SynthesisLabel" xml:space="preserve">
+    <value>Režim syntézy</value>
+  </data>
+  <data name="SynthesisDistributive" xml:space="preserve">
+    <value>Distributivní</value>
+  </data>
+  <data name="SynthesisIdeal" xml:space="preserve">
+    <value>Ideální</value>
+  </data>
+  <data name="GroupMethodLabel" xml:space="preserve">
+    <value>Skupinová agregace</value>
+  </data>
+  <data name="GroupMethodAij" xml:space="preserve">
+    <value>AIJ (agregace úsudků)</value>
+  </data>
+  <data name="GroupMethodAipGeometric" xml:space="preserve">
+    <value>AIP (priority — geometrický)</value>
+  </data>
+  <data name="GroupMethodAipArithmetic" xml:space="preserve">
+    <value>AIP (priority — aritmetický)</value>
+  </data>
+  <data name="ConsistencyThresholdLabel" xml:space="preserve">
+    <value>Práh konzistence (CR)</value>
+  </data>
+  <data name="ProjectTitleLabel" xml:space="preserve">
+    <value>Název projektu</value>
+  </data>
+  <data name="ProjectDescriptionLabel" xml:space="preserve">
+    <value>Popis</value>
+  </data>
+  <data name="GoalLabel" xml:space="preserve">
+    <value>Cíl rozhodování</value>
+  </data>
+  <data name="CriteriaLabel" xml:space="preserve">
+    <value>Kritéria</value>
+  </data>
+  <data name="SubCriteriaLabel" xml:space="preserve">
+    <value>Podkritéria</value>
+  </data>
+  <data name="AlternativesLabel" xml:space="preserve">
+    <value>Alternativy</value>
+  </data>
+  <data name="IntensitiesLabel" xml:space="preserve">
+    <value>Intenzity hodnocení</value>
+  </data>
+  <data name="AddCriterion" xml:space="preserve">
+    <value>Přidat kritérium</value>
+  </data>
+  <data name="AddSubCriterion" xml:space="preserve">
+    <value>Přidat podkritérium</value>
+  </data>
+  <data name="AddAlternative" xml:space="preserve">
+    <value>Přidat alternativu</value>
+  </data>
+  <data name="AddIntensity" xml:space="preserve">
+    <value>Přidat intenzitu</value>
+  </data>
+  <data name="EvaluatorsLabel" xml:space="preserve">
+    <value>Hodnotitelé</value>
+  </data>
+  <data name="ActiveEvaluatorLabel" xml:space="preserve">
+    <value>Aktivní hodnotitel</value>
+  </data>
+  <data name="EvaluatorNameLabel" xml:space="preserve">
+    <value>Jméno hodnotitele</value>
+  </data>
+  <data name="EvaluatorRoleLabel" xml:space="preserve">
+    <value>Role / poznámka</value>
+  </data>
+  <data name="EvaluatorWeightLabel" xml:space="preserve">
+    <value>Váha</value>
+  </data>
+  <data name="GroupConsensusLabel" xml:space="preserve">
+    <value>Skupinový konsenzus</value>
+  </data>
+  <data name="AddEvaluator" xml:space="preserve">
+    <value>Přidat hodnotitele</value>
+  </data>
+  <data name="EvaluatorImportSuccess" xml:space="preserve">
+    <value>Balíček hodnotitele byl úspěšně importován.</value>
+  </data>
+  <data name="EvaluatorHashMismatch" xml:space="preserve">
+    <value>Balíček hodnotitele neodpovídá aktuální struktuře hierarchie projektu.</value>
+  </data>
+  <data name="ComparisonViewSlider" xml:space="preserve">
+    <value>Posuvníky</value>
+  </data>
+  <data name="ComparisonViewMatrix" xml:space="preserve">
+    <value>Matice</value>
+  </data>
+  <data name="SaatyScale1" xml:space="preserve">
+    <value>Stejná důležitost</value>
+  </data>
+  <data name="SaatyScale2" xml:space="preserve">
+    <value>Slabá důležitost</value>
+  </data>
+  <data name="SaatyScale3" xml:space="preserve">
+    <value>Střední důležitost</value>
+  </data>
+  <data name="SaatyScale4" xml:space="preserve">
+    <value>Střední až silná</value>
+  </data>
+  <data name="SaatyScale5" xml:space="preserve">
+    <value>Silná důležitost</value>
+  </data>
+  <data name="SaatyScale6" xml:space="preserve">
+    <value>Silná až velmi silná</value>
+  </data>
+  <data name="SaatyScale7" xml:space="preserve">
+    <value>Velmi silná důležitost</value>
+  </data>
+  <data name="SaatyScale8" xml:space="preserve">
+    <value>Velmi, velmi silná</value>
+  </data>
+  <data name="SaatyScale9" xml:space="preserve">
+    <value>Extrémní důležitost</value>
+  </data>
+  <data name="ComparisonPromptFormat" xml:space="preserve">
+    <value>Porovnejte {0} vůči {1}</value>
+  </data>
+  <data name="AssignRatingPrompt" xml:space="preserve">
+    <value>Přiřaďte intenzitu hodnocení každé alternativě</value>
+  </data>
+  <data name="LambdaMaxLabel" xml:space="preserve">
+    <value>Hlavní vlastní číslo (λmax)</value>
+  </data>
+  <data name="ConsistencyIndexLabel" xml:space="preserve">
+    <value>Index konzistence (CI)</value>
+  </data>
+  <data name="RandomIndexLabel" xml:space="preserve">
+    <value>Náhodný index (RI)</value>
+  </data>
+  <data name="ConsistencyRatioLabel" xml:space="preserve">
+    <value>Poměr konzistence (CR)</value>
+  </data>
+  <data name="StatusConsistent" xml:space="preserve">
+    <value>Konzistentní</value>
+  </data>
+  <data name="StatusInconsistent" xml:space="preserve">
+    <value>Nekonzistentní</value>
+  </data>
+  <data name="InconsistencyAdvisorTitle" xml:space="preserve">
+    <value>Poradce konzistence</value>
+  </data>
+  <data name="InconsistencySuggestionFormat" xml:space="preserve">
+    <value>{0} vs {1}: aktuální {2}, ideální {3} (odchylka {4}x)</value>
+  </data>
+  <data name="WarningMatrixExceedsRiFormat" xml:space="preserve">
+    <value>Řád matice {0} překračuje limit Saatyho tabulky RI ({1}); RI je omezen maximální hodnotou.</value>
+  </data>
+  <data name="RankColumn" xml:space="preserve">
+    <value>Pořadí</value>
+  </data>
+  <data name="AlternativeColumn" xml:space="preserve">
+    <value>Alternativa</value>
+  </data>
+  <data name="GlobalScoreColumn" xml:space="preserve">
+    <value>Globální skóre</value>
+  </data>
+  <data name="IdealizedScoreColumn" xml:space="preserve">
+    <value>Idealizované skóre</value>
+  </data>
+  <data name="LocalWeightColumn" xml:space="preserve">
+    <value>Lokální váha</value>
+  </data>
+  <data name="GlobalWeightColumn" xml:space="preserve">
+    <value>Globální váha</value>
+  </data>
+  <data name="CriterionColumn" xml:space="preserve">
+    <value>Kritérium</value>
+  </data>
+  <data name="CriteriaContributionsTitle" xml:space="preserve">
+    <value>Příspěvky kritérií</value>
+  </data>
+  <data name="SensitivityTargetCriterionLabel" xml:space="preserve">
+    <value>Cílové kritérium</value>
+  </data>
+  <data name="SensitivityWeightLabel" xml:space="preserve">
+    <value>Váha kritéria</value>
+  </data>
+  <data name="SensitivityCrossoversTitle" xml:space="preserve">
+    <value>Body změny pořadí</value>
+  </data>
+  <data name="SensitivityNoCrossovers" xml:space="preserve">
+    <value>V intervalu [0, 1] nedochází k žádné změně pořadí.</value>
+  </data>
+  <data name="SensitivityCrossoverFormat" xml:space="preserve">
+    <value>{0} a {1} mají shodu při váze {2} (skóre {3})</value>
+  </data>
+  <data name="ExportFormatPdf" xml:space="preserve">
+    <value>Sestava PDF (.pdf)</value>
+  </data>
+  <data name="ExportFormatJson" xml:space="preserve">
+    <value>Data JSON (.json)</value>
+  </data>
+  <data name="ExportFormatCsv" xml:space="preserve">
+    <value>Tabulka CSV (.csv)</value>
+  </data>
+  <data name="ExportFormatExcel" xml:space="preserve">
+    <value>Sešit Excel (.xlsx)</value>
+  </data>
+  <data name="ExportFormatMarkdown" xml:space="preserve">
+    <value>Sestava Markdown (.md)</value>
+  </data>
+  <data name="ExportFormatHtml" xml:space="preserve">
+    <value>Sestava HTML (.html)</value>
+  </data>
+  <data name="ReportGeneratedOnFormat" xml:space="preserve">
+    <value>Vytvořeno {0}</value>
+  </data>
+  <data name="ReportSectionSummary" xml:space="preserve">
+    <value>Shrnutí</value>
+  </data>
+  <data name="ReportSectionHierarchy" xml:space="preserve">
+    <value>Hierarchie a váhy</value>
+  </data>
+  <data name="ReportSectionMatrices" xml:space="preserve">
+    <value>Párové matice a hodnocení</value>
+  </data>
+  <data name="ReportSectionGroup" xml:space="preserve">
+    <value>Skupinoví hodnotitelé a konsenzus</value>
+  </data>
+  <data name="ReportSectionSensitivity" xml:space="preserve">
+    <value>Analýza citlivosti</value>
+  </data>
+  <data name="ReportSectionDiagnostics" xml:space="preserve">
+    <value>Diagnostika konzistence</value>
+  </data>
+  <data name="ReportFooterNotice" xml:space="preserve">
+    <value>Vytvořeno pomocí Analytic Hierarchy Process (AHP) — PolyForm Noncommercial License 1.0.0</value>
+  </data>
+  <data name="ValidationNoCriteria" xml:space="preserve">
+    <value>Přidejte alespoň jedno kritérium k vyhodnocení hierarchie.</value>
+  </data>
+  <data name="ValidationNoAlternatives" xml:space="preserve">
+    <value>Přidejte alespoň jednu alternativu pro výpočet pořadí.</value>
+  </data>
+  <data name="ValidationNoEvaluators" xml:space="preserve">
+    <value>Přidejte alespoň jednoho hodnotitele.</value>
+  </data>
+  <data name="ValidationInvalidWeight" xml:space="preserve">
+    <value>Váha hodnotitele musí být konečné kladné číslo.</value>
+  </data>
+  <data name="ValidationMissingIntensities" xml:space="preserve">
+    <value>Definujte alespoň jednu intenzitu pro každé listové kritérium v režimu hodnocení.</value>
+  </data>
+  <data name="UnsavedChangesTitle" xml:space="preserve">
+    <value>Neuložené změny</value>
+  </data>
+  <data name="UnsavedChangesPrompt" xml:space="preserve">
+    <value>Máte neuložené změny. Chcete je před pokračováním uložit?</value>
+  </data>
+  <data name="ErrorFileLoadFailed" xml:space="preserve">
+    <value>Soubor se nepodařilo načíst.</value>
+  </data>
+  <data name="ErrorFileSaveFailed" xml:space="preserve">
+    <value>Soubor se nepodařilo uložit.</value>
+  </data>
+  <data name="ErrorExportFailed" xml:space="preserve">
+    <value>Sestavu se nepodařilo exportovat.</value>
+  </data>
+</root>

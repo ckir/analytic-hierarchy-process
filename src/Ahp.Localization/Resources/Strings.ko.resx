@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle" xml:space="preserve">
+    <value>계층화 분석 과정 (AHP)</value>
+  </data>
+  <data name="AppSubtitle" xml:space="preserve">
+    <value>다기준 의사결정 워크벤치</value>
+  </data>
+  <data name="NavHierarchy" xml:space="preserve">
+    <value>계층 구조</value>
+  </data>
+  <data name="NavEvaluators" xml:space="preserve">
+    <value>평가자</value>
+  </data>
+  <data name="NavComparisons" xml:space="preserve">
+    <value>쌍대 비교</value>
+  </data>
+  <data name="NavResults" xml:space="preserve">
+    <value>결과</value>
+  </data>
+  <data name="NavSensitivity" xml:space="preserve">
+    <value>민감도 분석</value>
+  </data>
+  <data name="ActionNew" xml:space="preserve">
+    <value>새로 만들기</value>
+  </data>
+  <data name="ActionOpen" xml:space="preserve">
+    <value>열기</value>
+  </data>
+  <data name="ActionSave" xml:space="preserve">
+    <value>저장</value>
+  </data>
+  <data name="ActionSaveAs" xml:space="preserve">
+    <value>다른 이름으로 저장</value>
+  </data>
+  <data name="ActionUndo" xml:space="preserve">
+    <value>실행 취소</value>
+  </data>
+  <data name="ActionRedo" xml:space="preserve">
+    <value>다시 실행</value>
+  </data>
+  <data name="ActionExport" xml:space="preserve">
+    <value>내보내기</value>
+  </data>
+  <data name="ActionAdd" xml:space="preserve">
+    <value>추가</value>
+  </data>
+  <data name="ActionRemove" xml:space="preserve">
+    <value>제거</value>
+  </data>
+  <data name="ActionReset" xml:space="preserve">
+    <value>초기화</value>
+  </data>
+  <data name="ActionImportEvaluator" xml:space="preserve">
+    <value>평가자 가져오기</value>
+  </data>
+  <data name="ActionExportEvaluator" xml:space="preserve">
+    <value>평가자 내보내기</value>
+  </data>
+  <data name="ActionApply" xml:space="preserve">
+    <value>적용</value>
+  </data>
+  <data name="ActionCancel" xml:space="preserve">
+    <value>취소</value>
+  </data>
+  <data name="ActionClose" xml:space="preserve">
+    <value>닫기</value>
+  </data>
+  <data name="ThemeLabel" xml:space="preserve">
+    <value>테마</value>
+  </data>
+  <data name="ThemeSystem" xml:space="preserve">
+    <value>시스템</value>
+  </data>
+  <data name="ThemeLight" xml:space="preserve">
+    <value>라이트</value>
+  </data>
+  <data name="ThemeDark" xml:space="preserve">
+    <value>다크</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>언어</value>
+  </data>
+  <data name="ExportLanguageLabel" xml:space="preserve">
+    <value>보고서 언어</value>
+  </data>
+  <data name="ModeLabel" xml:space="preserve">
+    <value>평가 모드</value>
+  </data>
+  <data name="ModeRelative" xml:space="preserve">
+    <value>상대 평가 (쌍대 비교)</value>
+  </data>
+  <data name="ModeRatings" xml:space="preserve">
+    <value>절대 평가 (등급)</value>
+  </data>
+  <data name="MethodLabel" xml:space="preserve">
+    <value>우선순위 산출법</value>
+  </data>
+  <data name="MethodEigenvector" xml:space="preserve">
+    <value>주고유벡터법</value>
+  </data>
+  <data name="MethodRgmm" xml:space="preserve">
+    <value>행 기하평균법 (RGMM)</value>
+  </data>
+  <data name="SynthesisLabel" xml:space="preserve">
+    <value>종합화 모드</value>
+  </data>
+  <data name="SynthesisDistributive" xml:space="preserve">
+    <value>분배형</value>
+  </data>
+  <data name="SynthesisIdeal" xml:space="preserve">
+    <value>이상형</value>
+  </data>
+  <data name="GroupMethodLabel" xml:space="preserve">
+    <value>그룹 통합</value>
+  </data>
+  <data name="GroupMethodAij" xml:space="preserve">
+    <value>AIJ (개별 판단 통합)</value>
+  </data>
+  <data name="GroupMethodAipGeometric" xml:space="preserve">
+    <value>AIP (우선순위 기하평균)</value>
+  </data>
+  <data name="GroupMethodAipArithmetic" xml:space="preserve">
+    <value>AIP (우선순위 산술평균)</value>
+  </data>
+  <data name="ConsistencyThresholdLabel" xml:space="preserve">
+    <value>일관성 임계값 (CR)</value>
+  </data>
+  <data name="ProjectTitleLabel" xml:space="preserve">
+    <value>프로젝트 제목</value>
+  </data>
+  <data name="ProjectDescriptionLabel" xml:space="preserve">
+    <value>설명</value>
+  </data>
+  <data name="GoalLabel" xml:space="preserve">
+    <value>의사결정 목표</value>
+  </data>
+  <data name="CriteriaLabel" xml:space="preserve">
+    <value>평가 기준</value>
+  </data>
+  <data name="SubCriteriaLabel" xml:space="preserve">
+    <value>하위 기준</value>
+  </data>
+  <data name="AlternativesLabel" xml:space="preserve">
+    <value>대안</value>
+  </data>
+  <data name="IntensitiesLabel" xml:space="preserve">
+    <value>평가 등급</value>
+  </data>
+  <data name="AddCriterion" xml:space="preserve">
+    <value>기준 추가</value>
+  </data>
+  <data name="AddSubCriterion" xml:space="preserve">
+    <value>하위 기준 추가</value>
+  </data>
+  <data name="AddAlternative" xml:space="preserve">
+    <value>대안 추가</value>
+  </data>
+  <data name="AddIntensity" xml:space="preserve">
+    <value>등급 추가</value>
+  </data>
+  <data name="EvaluatorsLabel" xml:space="preserve">
+    <value>평가자</value>
+  </data>
+  <data name="ActiveEvaluatorLabel" xml:space="preserve">
+    <value>활성 평가자</value>
+  </data>
+  <data name="EvaluatorNameLabel" xml:space="preserve">
+    <value>평가자 이름</value>
+  </data>
+  <data name="EvaluatorRoleLabel" xml:space="preserve">
+    <value>역할 / 메모</value>
+  </data>
+  <data name="EvaluatorWeightLabel" xml:space="preserve">
+    <value>가중치</value>
+  </data>
+  <data name="GroupConsensusLabel" xml:space="preserve">
+    <value>그룹 합의도</value>
+  </data>
+  <data name="AddEvaluator" xml:space="preserve">
+    <value>평가자 추가</value>
+  </data>
+  <data name="EvaluatorImportSuccess" xml:space="preserve">
+    <value>평가자 패키지를 성공적으로 가져왔습니다.</value>
+  </data>
+  <data name="EvaluatorHashMismatch" xml:space="preserve">
+    <value>평가자 패키지가 현재 프로젝트 계층 구조와 일치하지 않습니다.</value>
+  </data>
+  <data name="ComparisonViewSlider" xml:space="preserve">
+    <value>슬라이더 보기</value>
+  </data>
+  <data name="ComparisonViewMatrix" xml:space="preserve">
+    <value>행렬 보기</value>
+  </data>
+  <data name="SaatyScale1" xml:space="preserve">
+    <value>동등하게 중요</value>
+  </data>
+  <data name="SaatyScale2" xml:space="preserve">
+    <value>약간 더 중요</value>
+  </data>
+  <data name="SaatyScale3" xml:space="preserve">
+    <value>보통으로 중요</value>
+  </data>
+  <data name="SaatyScale4" xml:space="preserve">
+    <value>보통~강하게 중요</value>
+  </data>
+  <data name="SaatyScale5" xml:space="preserve">
+    <value>강하게 중요</value>
+  </data>
+  <data name="SaatyScale6" xml:space="preserve">
+    <value>강함~매우 강하게 중요</value>
+  </data>
+  <data name="SaatyScale7" xml:space="preserve">
+    <value>매우 강하게 중요</value>
+  </data>
+  <data name="SaatyScale8" xml:space="preserve">
+    <value>매우, 매우 강하게 중요</value>
+  </data>
+  <data name="SaatyScale9" xml:space="preserve">
+    <value>절대적으로 중요</value>
+  </data>
+  <data name="ComparisonPromptFormat" xml:space="preserve">
+    <value>{1} 대비 {0} 비교</value>
+  </data>
+  <data name="AssignRatingPrompt" xml:space="preserve">
+    <value>각 대안에 평가 등급을 지정하세요</value>
+  </data>
+  <data name="LambdaMaxLabel" xml:space="preserve">
+    <value>최대 고유값 (λmax)</value>
+  </data>
+  <data name="ConsistencyIndexLabel" xml:space="preserve">
+    <value>일관성 지수 (CI)</value>
+  </data>
+  <data name="RandomIndexLabel" xml:space="preserve">
+    <value>무작위 지수 (RI)</value>
+  </data>
+  <data name="ConsistencyRatioLabel" xml:space="preserve">
+    <value>일관성 비율 (CR)</value>
+  </data>
+  <data name="StatusConsistent" xml:space="preserve">
+    <value>일관됨</value>
+  </data>
+  <data name="StatusInconsistent" xml:space="preserve">
+    <value>비일관됨</value>
+  </data>
+  <data name="InconsistencyAdvisorTitle" xml:space="preserve">
+    <value>비일관성 안내</value>
+  </data>
+  <data name="InconsistencySuggestionFormat" xml:space="preserve">
+    <value>{0} vs {1}: 현재 {2}, 이상적 {3} (편차 {4}x)</value>
+  </data>
+  <data name="WarningMatrixExceedsRiFormat" xml:space="preserve">
+    <value>행렬 크기 {0}이 Saaty RI 표 한도({1})를 초과하여 최대값을 사용합니다.</value>
+  </data>
+  <data name="RankColumn" xml:space="preserve">
+    <value>순위</value>
+  </data>
+  <data name="AlternativeColumn" xml:space="preserve">
+    <value>대안</value>
+  </data>
+  <data name="GlobalScoreColumn" xml:space="preserve">
+    <value>종합 점수</value>
+  </data>
+  <data name="IdealizedScoreColumn" xml:space="preserve">
+    <value>이상화 점수</value>
+  </data>
+  <data name="LocalWeightColumn" xml:space="preserve">
+    <value>지역 가중치</value>
+  </data>
+  <data name="GlobalWeightColumn" xml:space="preserve">
+    <value>전역 가중치</value>
+  </data>
+  <data name="CriterionColumn" xml:space="preserve">
+    <value>기준</value>
+  </data>
+  <data name="CriteriaContributionsTitle" xml:space="preserve">
+    <value>기준별 기여도</value>
+  </data>
+  <data name="SensitivityTargetCriterionLabel" xml:space="preserve">
+    <value>대상 기준</value>
+  </data>
+  <data name="SensitivityWeightLabel" xml:space="preserve">
+    <value>기준 가중치</value>
+  </data>
+  <data name="SensitivityCrossoversTitle" xml:space="preserve">
+    <value>순위 역전 교차점</value>
+  </data>
+  <data name="SensitivityNoCrossovers" xml:space="preserve">
+    <value>[0, 1] 구간에서 순위 역전이 발생하지 않습니다.</value>
+  </data>
+  <data name="SensitivityCrossoverFormat" xml:space="preserve">
+    <value>{0}와 {1}가 가중치 {2}에서 동점 (점수 {3})</value>
+  </data>
+  <data name="ExportFormatPdf" xml:space="preserve">
+    <value>PDF 보고서 (.pdf)</value>
+  </data>
+  <data name="ExportFormatJson" xml:space="preserve">
+    <value>JSON 데이터 (.json)</value>
+  </data>
+  <data name="ExportFormatCsv" xml:space="preserve">
+    <value>CSV 표 (.csv)</value>
+  </data>
+  <data name="ExportFormatExcel" xml:space="preserve">
+    <value>Excel 통합 문서 (.xlsx)</value>
+  </data>
+  <data name="ExportFormatMarkdown" xml:space="preserve">
+    <value>Markdown 보고서 (.md)</value>
+  </data>
+  <data name="ExportFormatHtml" xml:space="preserve">
+    <value>HTML 보고서 (.html)</value>
+  </data>
+  <data name="ReportGeneratedOnFormat" xml:space="preserve">
+    <value>생성 일시: {0}</value>
+  </data>
+  <data name="ReportSectionSummary" xml:space="preserve">
+    <value>요약</value>
+  </data>
+  <data name="ReportSectionHierarchy" xml:space="preserve">
+    <value>계층 구조 및 가중치</value>
+  </data>
+  <data name="ReportSectionMatrices" xml:space="preserve">
+    <value>쌍대 비교 행렬 및 등급</value>
+  </data>
+  <data name="ReportSectionGroup" xml:space="preserve">
+    <value>그룹 평가자 및 합의도</value>
+  </data>
+  <data name="ReportSectionSensitivity" xml:space="preserve">
+    <value>민감도 분석</value>
+  </data>
+  <data name="ReportSectionDiagnostics" xml:space="preserve">
+    <value>일관성 진단</value>
+  </data>
+  <data name="ReportFooterNotice" xml:space="preserve">
+    <value>Analytic Hierarchy Process (AHP)로 생성 — PolyForm Noncommercial License 1.0.0</value>
+  </data>
+  <data name="ValidationNoCriteria" xml:space="preserve">
+    <value>계층 구조를 평가하려면 최소 하나의 기준을 추가하세요.</value>
+  </data>
+  <data name="ValidationNoAlternatives" xml:space="preserve">
+    <value>순위를 계산하려면 최소 하나의 대안을 추가하세요.</value>
+  </data>
+  <data name="ValidationNoEvaluators" xml:space="preserve">
+    <value>최소 한 명의 평가자를 추가하세요.</value>
+  </data>
+  <data name="ValidationInvalidWeight" xml:space="preserve">
+    <value>평가자 가중치는 유한한 양수여야 합니다.</value>
+  </data>
+  <data name="ValidationMissingIntensities" xml:space="preserve">
+    <value>절대 평가 모드에서는 각 말단 기준에 최소 하나의 등급을 정의하세요.</value>
+  </data>
+  <data name="UnsavedChangesTitle" xml:space="preserve">
+    <value>저장되지 않은 변경 사항</value>
+  </data>
+  <data name="UnsavedChangesPrompt" xml:space="preserve">
+    <value>저장되지 않은 변경 사항이 있습니다. 계속하기 전에 저장하시겠습니까?</value>
+  </data>
+  <data name="ErrorFileLoadFailed" xml:space="preserve">
+    <value>파일을 불러오지 못했습니다.</value>
+  </data>
+  <data name="ErrorFileSaveFailed" xml:space="preserve">
+    <value>파일을 저장하지 못했습니다.</value>
+  </data>
+  <data name="ErrorExportFailed" xml:space="preserve">
+    <value>보고서를 내보내지 못했습니다.</value>
+  </data>
+</root>

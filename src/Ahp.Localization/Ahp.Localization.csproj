@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>UI-independent 15-language localization catalog, embedded SIL OFL Noto Sans fonts, and explicit-culture formatting services for AHP.</Description>
+    <NeutralResourcesLanguage>en</NeutralResourcesLanguage>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Fonts\NotoSans-Regular.ttf" />
+    <EmbeddedResource Include="Fonts\NotoSans-Bold.ttf" />
+    <None Include="Fonts\OFL.txt" />
+  </ItemGroup>
+</Project>
