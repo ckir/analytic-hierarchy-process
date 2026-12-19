@@ -15,6 +15,8 @@
     <!-- Graphics, PDF & Excel Export (MIT) -->
     <PackageVersion Include="SkiaSharp" Version="3.119.4" />
     <PackageVersion Include="SkiaSharp.HarfBuzz" Version="3.119.4" />
+    <PackageVersion Include="SkiaSharp.NativeAssets.Linux" Version="3.119.4" />
+    <PackageVersion Include="HarfBuzzSharp.NativeAssets.Linux" Version="8.3.1.3" />
     <PackageVersion Include="ClosedXML" Version="0.105.1" />
 
     <!-- Testing (Apache-2.0 / MIT) -->

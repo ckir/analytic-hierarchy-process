@@ -11,7 +11,7 @@ This project uses the following permissively licensed third-party libraries and 
 |---|---|---|---|
 | **Avalonia UI** (`Avalonia`, `Avalonia.Desktop`, `Avalonia.Themes.Fluent`, `Avalonia.Fonts.Inter`, `Avalonia.Headless.XUnit`) | MIT License | Cross-platform desktop & future WebAssembly UI framework | https://github.com/AvaloniaUI/Avalonia |
 | **CommunityToolkit.Mvvm** | MIT License | MVVM base classes, commands, and source generators | https://github.com/CommunityToolkit/dotnet |
-| **SkiaSharp** & **SkiaSharp.HarfBuzz** | MIT License | Vector charts, PDF generation (`SKDocument.CreatePdf`), and multilingual text shaping | https://github.com/mono/SkiaSharp |
+| **SkiaSharp** & **HarfBuzzSharp** (`SkiaSharp`, `SkiaSharp.HarfBuzz`, `SkiaSharp.NativeAssets.Linux`, `HarfBuzzSharp.NativeAssets.Linux`) | MIT License | Vector charts, PDF generation (`SKDocument.CreatePdf`), Linux fontconfig native runtime, and multilingual text shaping | https://github.com/mono/SkiaSharp |
 | **ClosedXML** | MIT License | Excel (`.xlsx`) workbook export with live formulas | https://github.com/ClosedXML/ClosedXML |
 | **xUnit.net** (`xunit.v3`, `xunit.runner.visualstudio`) | Apache License 2.0 | Automated unit, integration, and headless UI testing | https://github.com/xunit/xunit |
 | **Microsoft.NET.Test.Sdk** | MIT License | .NET test host and runner integration | https://github.com/microsoft/vstest |
