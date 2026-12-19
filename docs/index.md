@@ -3,6 +3,8 @@
 
 # Analytic Hierarchy Process (AHP) Documentation
 
+[&larr; Back to AHP Workbench Home](https://ckir.github.io/analytic-hierarchy-process/)
+
 Welcome to the documentation for the cross-platform **.NET 11** Analytic Hierarchy Process (Thomas L. Saaty) desktop decision-analysis suite.
 
 ## Guides

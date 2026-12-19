@@ -24,8 +24,9 @@ This project uses the following permissively licensed third-party libraries and 
 
 > **CJK Script Note:** Japanese (`ja`), Korean (`ko`), Simplified Chinese (`zh-Hans`), and Traditional Chinese (`zh-Hant`) glyphs are resolved dynamically from installed host OS system fonts via SkiaSharp (`SKFontManager.Default.MatchCharacter`) rather than bundling a ~20 MB CJK font collection in the repository.
 
-## Documentation Tooling (Build-Time Only)
+## Documentation & Packaging Tooling (Build-Time Only)
 
 | Component | License | Purpose | Upstream |
 |---|---|---|---|
 | **DocFX** | MIT License | Static API and conceptual documentation site generator | https://github.com/dotnet/docfx |
+| **Inno Setup 7** | Inno Setup License (Jordan Russell) | Windows installer compiler (`ISCC.exe`) for self-contained `win-x64` and `win-arm64` setups | https://jrsoftware.org/isinfo.php |

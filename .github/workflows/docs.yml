@@ -35,10 +35,18 @@ jobs:
       - name: Build DocFX site
         run: docfx docs/docfx.json
 
+      - name: Assemble GitHub Pages site (landing page at /, DocFX docs at /api/)
+        run: |
+          rm -rf artifacts/pages
+          mkdir -p artifacts/pages/api
+          cp -a site/. artifacts/pages/
+          cp -a docs/_site/. artifacts/pages/api/
+          touch artifacts/pages/.nojekyll
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
         with:
-          path: docs/_site
+          path: artifacts/pages
 
   deploy:
     needs: build

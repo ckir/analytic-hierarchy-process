@@ -1,0 +1,170 @@
+name: Release Packages
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Optional semantic version override (defaults to Directory.Build.props <Version>)'
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  build-windows-installers:
+    runs-on: windows-latest
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Setup .NET 11
+        uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: 11.0.x
+
+      - name: Install Inno Setup 7
+        shell: pwsh
+        run: |
+          $isccPath = "${env:ProgramFiles}\Inno Setup 7\ISCC.exe"
+          if (-not (Test-Path -LiteralPath $isccPath)) {
+            winget install --id JRSoftware.InnoSetup.7 -e --silent --accept-source-agreements --accept-package-agreements
+          }
+          if (-not (Test-Path -LiteralPath $isccPath)) {
+            throw "Inno Setup 7 ISCC.exe not found at '$isccPath' after installation."
+          }
+
+      - name: Resolve version
+        id: version
+        shell: pwsh
+        run: |
+          if ("${{ github.ref }}" -like 'refs/tags/v*') {
+            $ver = "${{ github.ref_name }}".TrimStart('v', 'V')
+          } elseif (-not [string]::IsNullOrWhiteSpace("${{ inputs.version }}")) {
+            $ver = "${{ inputs.version }}".TrimStart('v', 'V')
+          } else {
+            [xml]$props = Get-Content -LiteralPath Directory.Build.props -Raw
+            $ver = ($props.Project.PropertyGroup.Version | Where-Object { $_ } | Select-Object -First 1).Trim()
+          }
+          Write-Host "Resolved installer version: $ver"
+          "version=$ver" >> $env:GITHUB_OUTPUT
+
+      - name: Build self-contained win-x64 and win-arm64 installers
+        shell: pwsh
+        run: pwsh -NoProfile -File build/Build-Installers.ps1 -Version "${{ steps.version.outputs.version }}" -Rids win-x64,win-arm64
+
+      - name: Upload Windows installer artifacts
+        uses: actions/upload-artifact@v7
+        with:
+          name: windows-installers
+          path: artifacts/installers/AhpWorkbench-*-setup.exe
+          if-no-files-found: error
+
+  build-linux-packages:
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Setup .NET 11
+        uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: 11.0.x
+
+      - name: Install Linux packaging tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y rpm desktop-file-utils
+
+      - name: Validate desktop entry
+        run: desktop-file-validate installer/linux/ahp-workbench.desktop
+
+      - name: Resolve version
+        id: version
+        run: |
+          if [[ "${{ github.ref }}" == refs/tags/v* ]]; then
+            ver="${{ github.ref_name }}"
+            ver="${ver#v}"
+            ver="${ver#V}"
+          elif [[ -n "${{ inputs.version }}" ]]; then
+            ver="${{ inputs.version }}"
+            ver="${ver#v}"
+            ver="${ver#V}"
+          else
+            ver="$(sed -n 's:.*<Version>\([^<]*\)</Version>.*:\1:p' Directory.Build.props | head -n 1 | tr -d '[:space:]\r')"
+          fi
+          echo "Resolved package version: $ver"
+          echo "version=$ver" >> "$GITHUB_OUTPUT"
+
+      - name: Build self-contained linux-x64 and linux-arm64 DEB and RPM packages
+        run: bash build/build-linux-packages.sh --version "${{ steps.version.outputs.version }}" --rids linux-x64,linux-arm64
+
+      - name: Inspect generated packages
+        run: |
+          for f in artifacts/packages/*.deb; do
+            echo "=== $f ==="
+            dpkg-deb -I "$f"
+          done
+          for f in artifacts/packages/*.rpm; do
+            echo "=== $f ==="
+            rpm -qip "$f"
+          done
+
+      - name: Upload Linux package artifacts
+        uses: actions/upload-artifact@v7
+        with:
+          name: linux-packages
+          path: |
+            artifacts/packages/*.deb
+            artifacts/packages/*.rpm
+          if-no-files-found: error
+
+  publish-release:
+    needs: [build-windows-installers, build-linux-packages]
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Download Windows and Linux artifacts
+        uses: actions/download-artifact@v8
+        with:
+          path: artifacts/release
+          merge-multiple: true
+
+      - name: Generate unified SHA256SUMS.txt
+        run: |
+          cd artifacts/release
+          rm -f SHA256SUMS.txt
+          LC_ALL=C ls -1 *.exe *.deb *.rpm | sort | xargs sha256sum > SHA256SUMS.txt
+          echo "=== Release Artifacts ==="
+          ls -lh *.exe *.deb *.rpm SHA256SUMS.txt
+          echo "=== SHA256SUMS.txt ==="
+          cat SHA256SUMS.txt
+
+      - name: Upload release checksums artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: release-checksums
+          path: artifacts/release/SHA256SUMS.txt
+          if-no-files-found: error
+
+      - name: Publish release assets to GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          tag="${{ github.ref_name }}"
+          files=(artifacts/release/*.exe artifacts/release/*.deb artifacts/release/*.rpm artifacts/release/SHA256SUMS.txt)
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" "${files[@]}" --clobber
+          else
+            gh release create "$tag" "${files[@]}" --generate-notes --title "AHP Workbench $tag"
+          fi

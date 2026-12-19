@@ -2,6 +2,7 @@
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
     <BuiltInComInteropSupport>true</BuiltInComInteropSupport>
+    <ApplicationIcon>Assets\AhpWorkbench.ico</ApplicationIcon>
     <Description>Cross-platform desktop executable host for Windows, macOS, and Linux.</Description>
   </PropertyGroup>
 

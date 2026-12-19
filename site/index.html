@@ -1,0 +1,280 @@
+<!doctype html>
+<!--
+ SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+ Copyright (c) 2026 Costas Kirgoussios
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>AHP Workbench — Structure the hierarchy. Synthesize the decision.</title>
+  <meta name="description" content="Cross-platform .NET 11 desktop workbench for Thomas L. Saaty's Analytic Hierarchy Process — 15 languages, offline group consensus, live consistency diagnostics, and 6 report export formats.">
+  <link rel="canonical" href="https://ckir.github.io/analytic-hierarchy-process/">
+  <meta property="og:title" content="AHP Workbench — Analytic Hierarchy Process Decision Suite">
+  <meta property="og:description" content="Structure the hierarchy. Synthesize the decision. Cross-platform .NET 11 workbench with 15 languages, offline group consensus, and 6 export formats.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ckir.github.io/analytic-hierarchy-process/">
+  <meta property="og:image" content="https://ckir.github.io/analytic-hierarchy-process/assets/og.jpg">
+  <link rel="icon" type="image/png" href="./assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <nav class="site-nav" aria-label="Main Navigation">
+    <div class="nav-wrap">
+      <a class="nav-brand" href="./">
+        <img src="./assets/icon.png" width="28" height="28" alt="AHP Workbench icon">
+        <span>AHP Workbench</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#workflow">Workflow</a></li>
+        <li><a href="#demo">Live Demo</a></li>
+        <li><a href="#capabilities">Capabilities</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="./api/">Docs &amp; API</a></li>
+      </ul>
+      <a class="cta nav-cta" href="#install">Download</a>
+    </div>
+  </nav>
+
+  <header class="hero" id="workflow">
+    <div class="banner-frame">
+      <img class="banner" src="./assets/banner.jpg" width="1670" height="941" alt="AHP Workbench abstract dark-neon visualization bridging a glowing orange decision goal node through hierarchical criteria to cyan ranked priority bars.">
+    </div>
+    <div class="wrap hero-body">
+      <span class="hero-kicker"><span class="dot" aria-hidden="true"></span>.NET 11 &middot; Avalonia 12 &middot; Thomas L. Saaty AHP</span>
+      <h1>Structure the hierarchy. Synthesize the decision.</h1>
+      <p class="subline">Cross-platform .NET 11 desktop workbench for Thomas L. Saaty's Analytic Hierarchy Process &mdash; 15 languages, offline group consensus, and 6 report formats.</p>
+
+      <ol class="stages" aria-label="AHP decision workflow stages">
+        <li class="warm"><span class="stage">Hierarchy</span><span class="role">Model</span><code>Goal &rarr; Criteria</code></li>
+        <li class="warm"><span class="stage">Judgments</span><span class="role">Input</span><code>Saaty 1&ndash;9 / Ratings</code></li>
+        <li class="cool"><span class="stage">Consistency</span><span class="role">Verify</span><code>&lambda;max &middot; CI &middot; CR</code></li>
+        <li class="warm"><span class="stage">Group Merge</span><span class="role">Offline</span><code>AIJ / AIP &middot; S*</code></li>
+        <li class="cool"><span class="stage">Sensitivity</span><span class="role">Stress-test</span><code>Rank Crossovers</code></li>
+        <li class="cool"><span class="stage">Export</span><span class="role">Deliver</span><code>PDF &middot; XLSX &middot; HTML</code></li>
+      </ol>
+      <p class="legend">Orange marks decision modeling and human judgments. Cyan marks mathematical verification, synthesis, and outputs.</p>
+
+      <div class="hero-actions">
+        <a class="cta" href="#install">Download Workbench</a>
+        <a class="cta-secondary" href="./api/">Docs &amp; API Reference</a>
+        <a class="cta-secondary" href="https://github.com/ckir/analytic-hierarchy-process">View on GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="demo" aria-labelledby="demo-heading">
+      <h2 id="demo-heading">Try the math live</h2>
+      <p class="section-intro">Adjust any pairwise comparison below on Saaty's 1&ndash;9 reciprocal scale. The browser computes the exact 3&times;3 Principal Right Eigenvector, &lambda;<sub>max</sub>, CI, and Consistency Ratio (RI&nbsp;=&nbsp;0.58) in real time &mdash; matching <code>Ahp.Core</code>.</p>
+
+      <div class="demo-window">
+        <div class="demo-header">
+          <span class="demo-dot red" aria-hidden="true"></span>
+          <span class="demo-dot yellow" aria-hidden="true"></span>
+          <span class="demo-dot green" aria-hidden="true"></span>
+          <span class="demo-title">ahp-workbench &mdash; Cloud Platform Selection &middot; 3&times;3 eigenvector engine</span>
+        </div>
+        <div class="demo-grid">
+          <div class="demo-pane warm-pane">
+            <span class="pane-title">Pairwise Judgments (Saaty 1&ndash;9)</span>
+
+            <div class="slider-row">
+              <div class="slider-meta">
+                <label class="slider-pair" for="pair-01">Cost vs Performance</label>
+                <span class="slider-val" id="val-01">3 : 1 Cost</span>
+              </div>
+              <input class="saaty-slider" id="pair-01" type="range" min="-8" max="8" step="1" value="-2" data-left="Cost" data-right="Performance">
+            </div>
+
+            <div class="slider-row">
+              <div class="slider-meta">
+                <label class="slider-pair" for="pair-02">Cost vs Reliability</label>
+                <span class="slider-val" id="val-02">1 : 2 Reliability</span>
+              </div>
+              <input class="saaty-slider" id="pair-02" type="range" min="-8" max="8" step="1" value="1" data-left="Cost" data-right="Reliability">
+            </div>
+
+            <div class="slider-row">
+              <div class="slider-meta">
+                <label class="slider-pair" for="pair-12">Performance vs Reliability</label>
+                <span class="slider-val" id="val-12">1 : 5 Reliability</span>
+              </div>
+              <input class="saaty-slider" id="pair-12" type="range" min="-8" max="8" step="1" value="4" data-left="Performance" data-right="Reliability">
+            </div>
+
+            <div class="demo-controls">
+              <button type="button" class="btn-advisor" id="autofix-btn">Auto-Fix CR</button>
+              <button type="button" class="btn-ghost" id="reset-btn">Reset Sample</button>
+            </div>
+          </div>
+
+          <div class="demo-pane cool-pane">
+            <span class="pane-title">
+              <span>Eigenvector Synthesis</span>
+              <span class="cr-badge ok" id="cr-badge">Consistent &le; 0.10</span>
+            </span>
+
+            <div class="bar-list">
+              <div>
+                <div class="bar-label-row">
+                  <span class="bar-name">Cost</span>
+                  <span class="bar-pct" id="pct-0">30.9%</span>
+                </div>
+                <div class="bar-track"><div class="bar-fill" id="bar-0" style="width: 30.9%"></div></div>
+              </div>
+              <div>
+                <div class="bar-label-row">
+                  <span class="bar-name">Performance</span>
+                  <span class="bar-pct" id="pct-1">10.9%</span>
+                </div>
+                <div class="bar-track"><div class="bar-fill" id="bar-1" style="width: 10.9%"></div></div>
+              </div>
+              <div>
+                <div class="bar-label-row">
+                  <span class="bar-name">Reliability</span>
+                  <span class="bar-pct" id="pct-2">58.2%</span>
+                </div>
+                <div class="bar-track"><div class="bar-fill lead" id="bar-2" style="width: 58.2%"></div></div>
+              </div>
+            </div>
+
+            <div class="metrics-row">
+              <div class="metric-box">
+                <span class="metric-k">&lambda;max</span>
+                <span class="metric-v" id="metric-lambda">3.004</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-k">CI</span>
+                <span class="metric-v" id="metric-ci">0.002</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-k">CR</span>
+                <span class="metric-v" id="metric-cr">0.003</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="capabilities" aria-labelledby="capabilities-heading">
+      <h2 id="capabilities-heading">Built for rigorous decision analysis</h2>
+      <p class="section-intro">Everything required for academic, engineering, policy, and personal multi-criteria studies &mdash; self-contained and 100% offline.</p>
+
+      <ul class="cards">
+        <li class="card warm">
+          <p class="tag">Modeling</p>
+          <h3>Multi-Level Hierarchies &amp; Ratings Mode</h3>
+          <p>Build arbitrary criteria and sub-criteria trees with classic pairwise comparisons, or switch to idealized Ratings intensity scales to evaluate large sets of alternatives without O(m&sup2;) comparisons.</p>
+        </li>
+        <li class="card cool">
+          <p class="tag">Mathematics</p>
+          <h3>Eigenvector, RGMM &amp; Consistency Advisor</h3>
+          <p>Switch between Principal Right Eigenvector and Row Geometric Mean Method (RGMM), Distributive or Ideal synthesis, Saaty RI table up to n&nbsp;=&nbsp;15, and one-click suggestions for top-5 inconsistent pairs.</p>
+        </li>
+        <li class="card warm">
+          <p class="tag">Collaboration</p>
+          <h3>100% Offline Group Consensus</h3>
+          <p>Manage weighted evaluators inside one <code>.ahp.json</code> file or exchange <code>.ahp-eval.json</code> packages merged locally via AIJ or AIP, guarded by SHA-256 <code>StructureHash</code> checks and Shannon-entropy consensus (S*).</p>
+        </li>
+        <li class="card cool">
+          <p class="tag">Robustness</p>
+          <h3>Sensitivity &amp; Exact Rank Crossovers</h3>
+          <p>Sweep any criterion weight from 0% to 100% in real time and inspect exact analytical crossover weights (t*) where competing alternatives swap rank.</p>
+        </li>
+        <li class="card warm">
+          <p class="tag">Multilingual</p>
+          <h3>15 Languages, Live Switching</h3>
+          <p>Switch the UI without restarting across <code>en</code>, <code>cs</code>, <code>de</code>, <code>es</code>, <code>fr</code>, <code>it</code>, <code>ja</code>, <code>ko</code>, <code>pl</code>, <code>pt-BR</code>, <code>ru</code>, <code>tr</code>, <code>zh-Hans</code>, <code>zh-Hant</code>, and <code>el</code>, backed by embedded Noto Sans and OS CJK fallback.</p>
+        </li>
+        <li class="card cool">
+          <p class="tag">Reporting</p>
+          <h3>6 Independent Report Export Formats</h3>
+          <p>Export executive-ready <strong>PDF</strong> (with SkiaSharp vector charts), <strong>JSON</strong>, <strong>CSV</strong>, formula-backed <strong>Excel (.xlsx)</strong>, <strong>Markdown</strong>, and standalone <strong>HTML</strong> in any supported language independently of the UI locale.</p>
+        </li>
+      </ul>
+
+      <ul class="value-grid" aria-label="Architecture highlights">
+        <li class="value-card">
+          <h3>Pure .NET 11 Core</h3>
+          <p><code>Ahp.Core</code> has zero UI dependencies, full XML doc comments, deterministic math, and clean WebAssembly readiness seams.</p>
+        </li>
+        <li class="value-card">
+          <h3>Native Avalonia 12 UI</h3>
+          <p>Hardware-accelerated cross-platform desktop UI with Light and Dark themes, matching SkiaSharp chart rendering, and 50-snapshot undo/redo.</p>
+        </li>
+        <li class="value-card">
+          <h3>Docs &amp; Math Reference</h3>
+          <p>Explore the <a href="./api/">DocFX documentation</a>, <a href="./api/math/saaty-ahp-reference.html">Saaty mathematical reference</a>, and generated <a href="./api/api/index.html">API reference</a>.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="install" aria-labelledby="install-heading">
+      <h2 id="install-heading">Install &amp; Download</h2>
+      <p class="section-intro">Self-contained packages bundle the .NET 11 runtime &mdash; no separate runtime installation required. Grab the latest builds from <a href="https://github.com/ckir/analytic-hierarchy-process/releases">GitHub Releases</a> or run from source.</p>
+
+      <div class="dl-grid">
+        <a class="dl-card" href="https://github.com/ckir/analytic-hierarchy-process/releases">
+          <span class="dl-os">Windows (Inno Setup 7)</span>
+          <span class="dl-meta">win-x64 &amp; win-arm64 &middot; .exe &middot; 15 languages</span>
+        </a>
+        <a class="dl-card" href="https://github.com/ckir/analytic-hierarchy-process/releases">
+          <span class="dl-os">Linux (DEB &amp; RPM)</span>
+          <span class="dl-meta">amd64/x86_64 &amp; arm64/aarch64 &middot; .deb &amp; .rpm</span>
+        </a>
+      </div>
+
+      <p id="copy-status" class="sr-only" role="status" aria-live="polite"></p>
+      <ul class="commands">
+        <li>
+          <code data-cmd>sudo apt install ./ahp-workbench_0.1.0_amd64.deb</code>
+          <small>Debian / Ubuntu</small>
+          <button type="button" class="copy-btn" data-copy="sudo apt install ./ahp-workbench_0.1.0_amd64.deb" aria-label="Copy command: sudo apt install ./ahp-workbench_0.1.0_amd64.deb">Copy</button>
+        </li>
+        <li>
+          <code data-cmd>sudo dnf install ./ahp-workbench-0.1.0-1.x86_64.rpm</code>
+          <small>Fedora / RHEL</small>
+          <button type="button" class="copy-btn" data-copy="sudo dnf install ./ahp-workbench-0.1.0-1.x86_64.rpm" aria-label="Copy command: sudo dnf install ./ahp-workbench-0.1.0-1.x86_64.rpm">Copy</button>
+        </li>
+        <li>
+          <code data-cmd>dotnet run --project src/Ahp.Desktop</code>
+          <small>Run from source (.NET 11)</small>
+          <button type="button" class="copy-btn" data-copy="dotnet run --project src/Ahp.Desktop" aria-label="Copy command: dotnet run --project src/Ahp.Desktop">Copy</button>
+        </li>
+        <li>
+          <code data-cmd>pwsh -NoProfile -File build/Build-Installers.ps1</code>
+          <small>Build Inno 7 installers</small>
+          <button type="button" class="copy-btn" data-copy="pwsh -NoProfile -File build/Build-Installers.ps1" aria-label="Copy command: pwsh -NoProfile -File build/Build-Installers.ps1">Copy</button>
+        </li>
+      </ul>
+
+      <p class="note">Every release publishes a unified <code>SHA256SUMS.txt</code> alongside the Windows installers and Linux packages. Licensed under <strong>PolyForm Noncommercial License 1.0.0</strong>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-grid">
+      <img src="./assets/icon.png" width="48" height="48" alt="AHP Workbench emblem">
+      <div>
+        <strong>AHP Workbench</strong>
+        <ul class="footer-links">
+          <li><a href="./api/">Documentation</a></li>
+          <li><a href="./api/guides/user-guide.html">User Guide</a></li>
+          <li><a href="./api/math/saaty-ahp-reference.html">Math Reference</a></li>
+          <li><a href="./api/api/index.html">API Reference</a></li>
+          <li><a href="https://github.com/ckir/analytic-hierarchy-process">GitHub</a></li>
+          <li><a href="https://github.com/ckir/analytic-hierarchy-process/releases">Releases</a></li>
+        </ul>
+        <p class="fine">Copyright (c) 2026 Costas Kirgoussios &mdash; Licensed under the PolyForm Noncommercial License 1.0.0.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

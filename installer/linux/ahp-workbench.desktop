@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=AHP Workbench
+GenericName=Decision Analysis Workbench
+Comment=Analytic Hierarchy Process (Thomas Saaty) multi-criteria decision workbench
+Exec=/usr/bin/ahp-workbench %F
+Icon=ahp-workbench
+Terminal=false
+Categories=Science;Math;
+StartupWMClass=Ahp.Desktop

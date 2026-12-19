@@ -62,7 +62,49 @@ Requires **DocFX** (`dotnet tool install -g docfx`):
 docfx docs/docfx.json
 ```
 
-The static site is generated in `docs/_site/` (git-ignored) and published via GitHub Pages (`.github/workflows/docs.yml`).
+The static site is generated in `docs/_site/` (git-ignored). On GitHub Pages (`.github/workflows/docs.yml`), the project landing site (`site/`) is published at `/` and the DocFX documentation & API reference (`docs/_site/`) is published at `/api/`.
+
+## Release Packages (Windows & Linux)
+
+Self-contained **.NET 11** installers and packages (no separate .NET runtime required) are built for both **Windows** and **Linux** and published together on version tags (`v*`) via [`.github/workflows/release.yml`](.github/workflows/release.yml) (manual runs supported via `workflow_dispatch`).
+
+### Windows Installers (Inno Setup 7)
+
+Built with **Inno Setup 7** (`SetupArchitecture=x64`, `modern dynamic` light/dark wizard, all 15 supported languages including Greek):
+
+- **Prerequisites:** .NET 11 SDK (`11.0.x`) and **Inno Setup 7** (`winget install --id JRSoftware.InnoSetup.7`).
+- **Build locally:**
+
+```powershell
+pwsh -NoProfile -File build/Build-Installers.ps1
+```
+
+Outputs in `artifacts/installers/` (git-ignored):
+
+- `AhpWorkbench-<version>-win-x64-setup.exe`
+- `AhpWorkbench-<version>-win-arm64-setup.exe`
+- `SHA256SUMS.txt`
+
+### Linux Packages (`.deb` & `.rpm`)
+
+Built with `dpkg-deb` and `rpmbuild` for Debian/Ubuntu (`.deb`) and Fedora/RHEL/openSUSE (`.rpm`), installing under `/opt/ahp-workbench` with a `/usr/bin/ahp-workbench` symlink, desktop entry, and `hicolor` PNG icons (`16–256` px):
+
+- **Prerequisites:** .NET 11 SDK (`11.0.x`), `dpkg-deb`, and `rpm` (`rpmbuild`).
+- **Build locally:**
+
+```bash
+bash build/build-linux-packages.sh
+```
+
+Outputs in `artifacts/packages/` (git-ignored):
+
+- `ahp-workbench_<version>_amd64.deb`
+- `ahp-workbench_<version>_arm64.deb`
+- `ahp-workbench-<version>-1.x86_64.rpm`
+- `ahp-workbench-<version>-1.aarch64.rpm`
+- `SHA256SUMS.txt`
+
+GitHub Releases attach all six installers/packages alongside a unified `SHA256SUMS.txt`.
 
 ## Release Publishing
 

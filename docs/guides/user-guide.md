@@ -15,6 +15,28 @@ dotnet run --project src/Ahp.Desktop
 
 A new session loads a ready-to-explore multi-level sample study (*Cloud Platform Selection*) so you can inspect comparisons, charts, consistency diagnostics, and sensitivity curves immediately.
 
+### Windows Installation
+
+Prebuilt **self-contained Windows installers** built with Inno Setup 7 are published on GitHub Releases for both `win-x64` and `win-arm64` (`AhpWorkbench-<version>-win-x64-setup.exe` and `AhpWorkbench-<version>-win-arm64-setup.exe`, alongside `SHA256SUMS.txt`):
+
+- **No separate .NET runtime required** (bundles the .NET 11 runtime).
+- **Per-user or all-users install** selectable during setup (defaults to per-user, no administrator rights required).
+- **15 installer languages** matching the workbench UI (`en`, `cs`, `de`, `es`, `fr`, `it`, `ja`, `ko`, `pl`, `pt-BR`, `ru`, `tr`, `zh-Hans`, `zh-Hant`, and `el`).
+
+### Linux Installation (`.deb` & `.rpm`)
+
+Prebuilt **self-contained Linux packages** are published on GitHub Releases alongside the Windows installers and require no separate .NET runtime:
+
+```bash
+# Debian / Ubuntu (x64; substitute arm64 for ARM64)
+sudo apt install ./ahp-workbench_<version>_amd64.deb
+
+# Fedora / RHEL / Rocky / AlmaLinux (x64; substitute aarch64 for ARM64)
+sudo dnf install ./ahp-workbench-<version>-1.x86_64.rpm
+```
+
+Packages install into `/opt/ahp-workbench`, register `/usr/bin/ahp-workbench`, and add a desktop launcher with multi-resolution `hicolor` icons.
+
 ## Workspace Anatomy
 
 - **Top Toolbar:**
