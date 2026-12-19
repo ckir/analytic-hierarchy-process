@@ -58,8 +58,11 @@ if ([string]::IsNullOrWhiteSpace($IsccPath)) {
     }
     foreach ($candidate in $candidates) {
         if ($candidate -and (Test-Path -LiteralPath $candidate)) {
-            $IsccPath = $candidate
-            break
+            $candidateBanner = (& $candidate 2>&1 | Out-String)
+            if ($candidateBanner -match 'Inno Setup 7') {
+                $IsccPath = $candidate
+                break
+            }
         }
     }
 }
