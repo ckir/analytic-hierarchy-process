@@ -72,7 +72,8 @@ jobs:
 
       - name: Build self-contained win-x64 and win-arm64 installers
         shell: pwsh
-        run: pwsh -NoProfile -File build/Build-Installers.ps1 -Version "${{ steps.version.outputs.version }}" -Rids win-x64,win-arm64
+        run: |
+          & ./build/Build-Installers.ps1 -Version "${{ steps.version.outputs.version }}" -Rids @('win-x64', 'win-arm64')
 
       - name: Upload Windows installer artifacts
         uses: actions/upload-artifact@v7
