@@ -32,13 +32,28 @@ jobs:
       - name: Install Inno Setup 7
         shell: pwsh
         run: |
-          $isccPath = "${env:ProgramFiles}\Inno Setup 7\ISCC.exe"
-          if (-not (Test-Path -LiteralPath $isccPath)) {
-            winget install --id JRSoftware.InnoSetup.7 -e --silent --accept-source-agreements --accept-package-agreements
+          function Find-Iscc7 {
+            $candidates = @(
+              "${env:ProgramFiles}\Inno Setup 7\ISCC.exe",
+              "${env:LOCALAPPDATA}\Programs\Inno Setup 7\ISCC.exe",
+              "${env:ProgramFiles(x86)}\Inno Setup 7\ISCC.exe"
+            )
+            $cmd = Get-Command iscc -ErrorAction SilentlyContinue
+            if ($cmd) { $candidates += $cmd.Source }
+            foreach ($p in $candidates) {
+              if ($p -and (Test-Path -LiteralPath $p)) { return $p }
+            }
+            return $null
           }
-          if (-not (Test-Path -LiteralPath $isccPath)) {
-            throw "Inno Setup 7 ISCC.exe not found at '$isccPath' after installation."
+          $isccPath = Find-Iscc7
+          if (-not $isccPath) {
+            winget install --id JRSoftware.InnoSetup.7 -e --scope machine --silent --accept-source-agreements --accept-package-agreements
+            $isccPath = Find-Iscc7
           }
+          if (-not $isccPath) {
+            throw "Inno Setup 7 ISCC.exe not found after installation."
+          }
+          Write-Host "Using Inno Setup 7 compiler: $isccPath"
 
       - name: Resolve version
         id: version

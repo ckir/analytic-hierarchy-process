@@ -49,6 +49,7 @@ $OutputDir = [System.IO.Path]::GetFullPath($OutputDir)
 if ([string]::IsNullOrWhiteSpace($IsccPath)) {
     $candidates = @(
         "${env:ProgramFiles}\Inno Setup 7\ISCC.exe",
+        "${env:LOCALAPPDATA}\Programs\Inno Setup 7\ISCC.exe",
         "${env:ProgramFiles(x86)}\Inno Setup 7\ISCC.exe"
     )
     $pathCmd = Get-Command 'iscc' -ErrorAction SilentlyContinue
