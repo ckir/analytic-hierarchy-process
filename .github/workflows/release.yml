@@ -43,6 +43,7 @@ jobs:
             foreach ($p in $candidates) {
               if ($p -and (Test-Path -LiteralPath $p)) {
                 $banner = (& $p 2>&1 | Out-String)
+                $global:LASTEXITCODE = 0
                 if ($banner -match 'Inno Setup 7') { return $p }
               }
             }
@@ -58,6 +59,7 @@ jobs:
           }
           "ISCC7_PATH=$isccPath" >> $env:GITHUB_ENV
           Write-Host "Using Inno Setup 7 compiler: $isccPath"
+          $global:LASTEXITCODE = 0
 
       - name: Resolve version
         id: version

@@ -59,6 +59,7 @@ if ([string]::IsNullOrWhiteSpace($IsccPath)) {
     foreach ($candidate in $candidates) {
         if ($candidate -and (Test-Path -LiteralPath $candidate)) {
             $candidateBanner = (& $candidate 2>&1 | Out-String)
+            $global:LASTEXITCODE = 0
             if ($candidateBanner -match 'Inno Setup 7') {
                 $IsccPath = $candidate
                 break
@@ -72,6 +73,7 @@ if ([string]::IsNullOrWhiteSpace($IsccPath) -or -not (Test-Path -LiteralPath $Is
 }
 
 $banner = (& $IsccPath 2>&1 | Out-String)
+$global:LASTEXITCODE = 0
 if ($banner -notmatch 'Inno Setup 7') {
     throw "Expected Inno Setup 7 at '$IsccPath', but got:`n$banner"
 }
